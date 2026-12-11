@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+vp staged
+bun run typecheck
+bun run lint:comments --staged

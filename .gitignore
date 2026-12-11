@@ -1,0 +1,16 @@
+node_modules/
+/.vite-hooks/_/
+dist/
+coverage/
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+*.log
+.DS_Store
+.claude/settings.local.json
+.vitest/
+.cache/
+
+# 実物の外観を含むため手元だけで作る
+/prototypes/shibuya/public/chunk/

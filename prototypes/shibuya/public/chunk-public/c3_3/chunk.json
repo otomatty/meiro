@@ -1,0 +1,1637 @@
+{
+	"quantization": {
+		"min": [28.268569946289062, -0.9256685972213745, 35.71553419931158],
+		"max": [78.14934539794922, 44.919979095458984, 76.55064392089844]
+	},
+	"atlas": {
+		"file": "atlas.png",
+		"width": 1024,
+		"height": 4096
+	},
+	"buildings": [
+		{
+			"id": "bldg_f2f97efe-f4cb-4587-98c5-af2eb0fdf585",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 27.4,
+			"storeys": 9,
+			"firstVertex": 0,
+			"vertexCount": 372,
+			"bounds": {
+				"min": [70.9213638305664, -0.8799623847007751, 60.78309631347656],
+				"max": [73.60567474365234, 6.909138202667236, 63.41737747192383]
+			}
+		},
+		{
+			"id": "bldg_f0efa084-1dd6-45ab-83c3-4bf1f151010f",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 27.8,
+			"storeys": 8,
+			"firstVertex": 372,
+			"vertexCount": 300,
+			"bounds": {
+				"min": [67.34556579589844, -0.6795976161956787, 56.97745895385742],
+				"max": [70.26554107666016, 7.732666015625, 59.86377716064453]
+			}
+		},
+		{
+			"id": "bldg_db6a1706-76af-4298-9a52-a8d9c272c750",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 44.6,
+			"storeys": 35,
+			"firstVertex": 672,
+			"vertexCount": 432,
+			"bounds": {
+				"min": [40.970558166503906, -0.8788129091262817, 49.2922248840332],
+				"max": [50.94002151489258, 10.955635070800781, 59.24923324584961]
+			}
+		},
+		{
+			"id": "bldg_b7d65b76-e889-41ed-8c23-e2cb7ebe2ae2",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 17.4,
+			"storeys": 5,
+			"firstVertex": 1104,
+			"vertexCount": 156,
+			"bounds": {
+				"min": [69.87959289550781, -0.783187985420227, 59.73428726196289],
+				"max": [72.58428192138672, 4.851114273071289, 62.373390197753906]
+			}
+		},
+		{
+			"id": "bldg_993b523f-5c1f-43cc-9358-98bb213c9aec",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 12.6,
+			"storeys": null,
+			"firstVertex": 1260,
+			"vertexCount": 96,
+			"bounds": {
+				"min": [72.30755615234375, -0.13901111483573914, 45.55164337158203],
+				"max": [73.43629455566406, 5.044690132141113, 47.77375030517578]
+			}
+		},
+		{
+			"id": "bldg_9732ffb4-f62a-4c25-b5bc-0659aa0d624b",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 9.4,
+			"storeys": null,
+			"firstVertex": 1356,
+			"vertexCount": 180,
+			"bounds": {
+				"min": [69.12451934814453, -0.07235461100935936, 45.04655075073242],
+				"max": [70.7406234741211, 2.664276123046875, 46.31204605102539]
+			}
+		},
+		{
+			"id": "bldg_88c6687f-ef34-4daa-b3ed-e10668ed542b",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 14.1,
+			"storeys": null,
+			"firstVertex": 1536,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [40.293025970458984, -0.9234252572059631, 46.805908203125],
+				"max": [46.97865676879883, 3.111072301864624, 52.14964294433594]
+			}
+		},
+		{
+			"id": "bldg_75b4551a-46bb-4961-996f-6f1ca31bc940",
+			"kind": "building",
+			"name": null,
+			"usage": "商業施設",
+			"height": 13.4,
+			"storeys": 2,
+			"firstVertex": 1572,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [71.84504699707031, -0.8117110133171082, 61.71437454223633],
+				"max": [74.27915954589844, 3.809420347213745, 64.0687255859375]
+			}
+		},
+		{
+			"id": "bldg_68f9290c-c943-41ba-b6f0-411b30187dd1",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 35,
+			"storeys": 11,
+			"firstVertex": 1680,
+			"vertexCount": 348,
+			"bounds": {
+				"min": [66.0187759399414, -0.7661457061767578, 55.636600494384766],
+				"max": [68.96632385253906, 9.8287992477417, 58.580467224121094]
+			}
+		},
+		{
+			"id": "bldg_4d402c49-93f8-4b6c-81a1-10313d1acfd6",
+			"kind": "building",
+			"name": null,
+			"usage": "商業施設",
+			"height": 14.6,
+			"storeys": 4,
+			"firstVertex": 2028,
+			"vertexCount": 1104,
+			"bounds": {
+				"min": [57.56595230102539, -0.37359412014484406, 48.883689880371094],
+				"max": [65.35662078857422, 3.470738172531128, 54.47612380981445]
+			}
+		},
+		{
+			"id": "bldg_44c70085-7e9e-444d-96b5-e14aa8aedf4b",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 27.5,
+			"storeys": 9,
+			"firstVertex": 3132,
+			"vertexCount": 1248,
+			"bounds": {
+				"min": [72.55622100830078, -0.8097715377807617, 62.48341751098633],
+				"max": [75.30839538574219, 7.4058380126953125, 65.21268463134766]
+			}
+		},
+		{
+			"id": "bldg_3b45c98f-e0c3-4e1d-af26-f92639cb78c0",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 36.7,
+			"storeys": 9,
+			"firstVertex": 4380,
+			"vertexCount": 939,
+			"bounds": {
+				"min": [47.16196823120117, -0.5123514235019684, 47.58926773071289],
+				"max": [53.7219123840332, 12.415325164794922, 53.303829193115234]
+			}
+		},
+		{
+			"id": "bldg_1db9c375-4ff6-4e3a-8c05-3a5c37e4580d",
+			"kind": "building",
+			"name": "渋谷ストリーム",
+			"usage": "業務施設",
+			"height": 171.3,
+			"storeys": 35,
+			"firstVertex": 5319,
+			"vertexCount": 3306,
+			"bounds": {
+				"min": [47.28549575805664, -0.9035859107971191, 52.29191970825195],
+				"max": [73.60929870605469, 44.919979095458984, 74.56468200683594]
+			}
+		},
+		{
+			"id": "bldg_0d7fda6a-2d84-4b49-80e7-97485781a0da",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 23.4,
+			"storeys": 8,
+			"firstVertex": 8625,
+			"vertexCount": 240,
+			"bounds": {
+				"min": [68.66497039794922, -0.6887797117233276, 58.3483772277832],
+				"max": [71.55278778076172, 6.3188629150390625, 61.197139739990234]
+			}
+		},
+		{
+			"id": "bldg_00c4ceb5-7019-43cc-89cf-880f3d12aad6",
+			"kind": "building",
+			"name": null,
+			"usage": "商業施設",
+			"height": 16.1,
+			"storeys": 4,
+			"firstVertex": 8865,
+			"vertexCount": 498,
+			"bounds": {
+				"min": [65.18042755126953, -0.7968609929084778, 54.632877349853516],
+				"max": [67.72699737548828, 3.8066532611846924, 57.06097412109375]
+			}
+		},
+		{
+			"id": "bldg_4533ca6b-757a-438b-a271-3f96f05208fe",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 11.2,
+			"storeys": null,
+			"firstVertex": 9363,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [36.729026794433594, -0.855462908744812, 39.41254425048828],
+				"max": [43.313167572021484, 2.7978579998016357, 45.026939392089844]
+			}
+		},
+		{
+			"id": "bldg_140d14bc-f7bd-45fa-a429-c296f4082805",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 23.5,
+			"storeys": null,
+			"firstVertex": 9423,
+			"vertexCount": 1326,
+			"bounds": {
+				"min": [28.268569946289062, -0.9256685972213745, 49.79436111450195],
+				"max": [51.36015319824219, 8.028390884399414, 70.22914123535156]
+			}
+		},
+		{
+			"id": "bldg_c8c721d8-46ef-4fe1-bc43-b7501a4427cf",
+			"kind": "building",
+			"name": null,
+			"usage": "運輸倉庫施設",
+			"height": 9.6,
+			"storeys": 2,
+			"firstVertex": 10749,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [43.01756286621094, -0.31286923587322235, 66.46166229248047],
+				"max": [49.69757080078125, 2.8283965587615967, 74.46150970458984]
+			}
+		},
+		{
+			"id": "bldg_2a9542af-e98b-4e86-b50d-681c6cc55019",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 38.2,
+			"storeys": 9,
+			"firstVertex": 10785,
+			"vertexCount": 612,
+			"bounds": {
+				"min": [68.23052978515625, -0.281831756234169, 71.8210678100586],
+				"max": [73.11009979248047, 10.66749382019043, 76.55064392089844]
+			}
+		},
+		{
+			"id": "frn_1d40a19b-baa9-4d6f-90a9-374376b3b506",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11397,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [63.330596923828125, 0.1062309518456459, 39.06965637207031],
+				"max": [63.34311294555664, 0.769882321357727, 39.081729888916016]
+			}
+		},
+		{
+			"id": "frn_23e6fc80-fe2b-4fe1-8e20-e3ab436cb700",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11505,
+			"vertexCount": 228,
+			"bounds": {
+				"min": [63.28759002685547, 0.6333099007606506, 38.98316955566406],
+				"max": [63.346073150634766, 0.7833101153373718, 39.12499237060547]
+			}
+		},
+		{
+			"id": "frn_0d488ab9-a5b3-466c-93fb-f034f2bfba87",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11733,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [63.0742301940918, 0.10432539880275726, 39.504150390625],
+				"max": [63.214195251464844, 0.19396768510341644, 39.64706039428711]
+			}
+		},
+		{
+			"id": "frn_4f22a8df-9184-4d27-a118-daa85d9266ae",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11769,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [63.28758239746094, 0.5858021378517151, 38.9831657409668],
+				"max": [63.3460693359375, 0.6308178901672363, 39.12499237060547]
+			}
+		},
+		{
+			"id": "frn_504afe7b-7262-4838-bf35-0aba43da83f2",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11805,
+			"vertexCount": 720,
+			"bounds": {
+				"min": [63.0843505859375, 0.19395416975021362, 39.52410888671875],
+				"max": [63.19175338745117, 0.5083063244819641, 39.6248664855957]
+			}
+		},
+		{
+			"id": "frn_2874f54e-2771-4f49-8ec9-452c437f341f",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 12525,
+			"vertexCount": 111,
+			"bounds": {
+				"min": [62.75148391723633, -0.0054926518350839615, 38.59407043457031],
+				"max": [64.62262725830078, 0.07621879875659943, 40.09001922607422]
+			}
+		},
+		{
+			"id": "frn_e4949692-48f6-4a44-b786-6afc98d56981",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 12636,
+			"vertexCount": 558,
+			"bounds": {
+				"min": [71.65196228027344, -0.14462317526340485, 52.7177848815918],
+				"max": [78.14934539794922, 0.026776636019349098, 60.03619384765625]
+			}
+		},
+		{
+			"id": "frn_a75b8c11-4fa5-48ec-a98c-c513398f3a51",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 13194,
+			"vertexCount": 90,
+			"bounds": {
+				"min": [65.5024642944336, -0.14401386678218842, 45.56468200683594],
+				"max": [77.37661743164062, 0.07319745421409607, 57.05211639404297]
+			}
+		},
+		{
+			"id": "frn_4784672b-20e0-4cfe-ac12-508bea20df92",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 13284,
+			"vertexCount": 177,
+			"bounds": {
+				"min": [73.13815307617188, -0.08012281358242035, 53.15581130981445],
+				"max": [74.71907806396484, -0.012951390817761421, 54.687156677246094]
+			}
+		},
+		{
+			"id": "frn_34dee84f-7b48-4594-95b4-750338e13558",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 13461,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [67.5019760131836, 1.0833483934402466, 44.527984619140625],
+				"max": [67.54402160644531, 1.0905872583389282, 44.659950256347656]
+			}
+		},
+		{
+			"id": "frn_48ab446e-2657-4bd6-a547-bf3c17a4527f",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 13545,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [67.3725814819336, 0.7813922762870789, 44.412471771240234],
+				"max": [67.50789642333984, 1.0938950777053833, 44.52788162231445]
+			}
+		},
+		{
+			"id": "frn_0a4c1c9c-3d96-43e9-abf5-ad356053ebae",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 14637,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [67.46643829345703, 0.8083694577217102, 44.706729888916016],
+				"max": [67.53831481933594, 0.8155949115753174, 44.78586196899414]
+			}
+		},
+		{
+			"id": "frn_12ee901c-da91-4f24-b87a-904dee1dc6c5",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 14721,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [67.50196075439453, 0.8083484172821045, 44.527976989746094],
+				"max": [67.54400634765625, 0.8155872225761414, 44.659942626953125]
+			}
+		},
+		{
+			"id": "frn_987eef13-9aa4-46e9-b5c5-993e5dfe539a",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 14805,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [67.46644592285156, 1.0683693885803223, 44.70673751831055],
+				"max": [67.538330078125, 1.0755950212478638, 44.78586959838867]
+			}
+		},
+		{
+			"id": "frn_408f8f08-b264-4a10-96b7-3bed21a073cb",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 14889,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [67.31776428222656, 0.7786690592765808, 44.723140716552734],
+				"max": [67.4682388305664, 1.0911731719970703, 44.87412643432617]
+			}
+		},
+		{
+			"id": "frn_0750bb03-f3c9-4a63-a38d-e5d53e53ece1",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 15981,
+			"vertexCount": 72,
+			"bounds": {
+				"min": [67.42320251464844, 0.818170964717865, 44.690223693847656],
+				"max": [67.50651550292969, 1.0681774616241455, 44.77306365966797]
+			}
+		},
+		{
+			"id": "frn_44bfda15-9033-4886-b953-54243181ae06",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16053,
+			"vertexCount": 72,
+			"bounds": {
+				"min": [67.47608947753906, 0.8301780819892883, 44.54641342163086],
+				"max": [67.52993774414062, 1.0801880359649658, 44.616722106933594]
+			}
+		},
+		{
+			"id": "frn_6f55ed36-0ab5-4441-848a-6f58907a8bae",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16125,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [67.52872467041016, 0.12754404544830322, 44.66517639160156],
+				"max": [67.56377410888672, 1.1206731796264648, 44.698509216308594]
+			}
+		},
+		{
+			"id": "frn_a7d0b8eb-e7f1-417a-b00c-23a69eb7062a",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16233,
+			"vertexCount": 177,
+			"bounds": {
+				"min": [67.70903778076172, -0.14207832515239716, 48.02676773071289],
+				"max": [69.2352294921875, -0.13230091333389282, 49.558040618896484]
+			}
+		},
+		{
+			"id": "frn_b875cf5e-ed26-49c5-aa3c-b9dd14746bea",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16410,
+			"vertexCount": 6,
+			"bounds": {
+				"min": [65.29551696777344, 0.09036135673522949, 39.829830169677734],
+				"max": [67.3786849975586, 0.13788852095603943, 43.479190826416016]
+			}
+		},
+		{
+			"id": "frn_6e02a46b-59ad-4234-ace2-c3d6d09ef180",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16416,
+			"vertexCount": 498,
+			"bounds": {
+				"min": [62.712135314941406, -0.15181225538253784, 45.826927185058594],
+				"max": [69.28581237792969, 0.02051909640431404, 52.39582443237305]
+			}
+		},
+		{
+			"id": "frn_87443e98-d0c6-4e3a-b571-1a52bbc6e8d1",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 16914,
+			"vertexCount": 144,
+			"bounds": {
+				"min": [62.80757141113281, -0.14855627715587616, 45.89891052246094],
+				"max": [69.06597900390625, -0.018544651567935944, 52.19689178466797]
+			}
+		},
+		{
+			"id": "frn_1f037504-fc73-426e-84dd-ac6fd51302f5",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 17058,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [64.35196685791016, -0.14474830031394958, 45.4626579284668],
+				"max": [71.69550323486328, 0.003406209871172905, 52.748050689697266]
+			}
+		},
+		{
+			"id": "frn_f0cbe1c2-9763-47c6-b0a6-384627d758fe",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 17094,
+			"vertexCount": 117,
+			"bounds": {
+				"min": [66.88560485839844, -0.10953783988952637, 44.603816986083984],
+				"max": [68.66667938232422, 0.1099669337272644, 47.84329605102539]
+			}
+		},
+		{
+			"id": "frn_fb51c085-a6fb-4ba6-9dfb-37843f81ef10",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 17211,
+			"vertexCount": 192,
+			"bounds": {
+				"min": [67.1326675415039, 0.12116127461194992, 42.868553161621094],
+				"max": [68.64907836914062, 0.1884586364030838, 44.19622039794922]
+			}
+		},
+		{
+			"id": "frn_10896a07-1839-401e-b8d4-6ecea1408b95",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 17403,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [63.603912353515625, 1.3181911706924438, 42.98273468017578],
+				"max": [63.916259765625, 1.4307048320770264, 43.23171615600586]
+			}
+		},
+		{
+			"id": "frn_324fe9b7-44e0-4f64-a817-5bb8a6d27c51",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 18495,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [63.779563903808594, 1.2719669342041016, 43.16551971435547],
+				"max": [63.80268859863281, 1.6161696910858154, 43.18864059448242]
+			}
+		},
+		{
+			"id": "frn_0077b762-9ac3-4252-9fb1-9c197afc9e61",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 18579,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [63.603904724121094, 1.2019411325454712, 42.982730865478516],
+				"max": [63.916255950927734, 1.3144547939300537, 43.231712341308594]
+			}
+		},
+		{
+			"id": "frn_2dd0e9b7-2106-4b6d-8219-a1bcb631c7b6",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 19671,
+			"vertexCount": 2094,
+			"bounds": {
+				"min": [59.714778900146484, -0.1082317903637886, 44.13434600830078],
+				"max": [67.98593139648438, 0.14714038372039795, 45.01632308959961]
+			}
+		},
+		{
+			"id": "frn_f3183094-8d41-4cc3-b1e4-1edf77d32019",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 21765,
+			"vertexCount": 57,
+			"bounds": {
+				"min": [62.20314407348633, -0.0978812500834465, 45.35806655883789],
+				"max": [64.41320037841797, 0.004475739318877459, 47.34911346435547]
+			}
+		},
+		{
+			"id": "frn_b8514b7f-813c-4db3-b02e-a7c2750956d5",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 21822,
+			"vertexCount": 1329,
+			"bounds": {
+				"min": [63.813228607177734, 0.03144072741270065, 39.938262939453125],
+				"max": [67.13398742675781, 0.12226688116788864, 44.20994186401367]
+			}
+		},
+		{
+			"id": "frn_ecf24e42-15f3-42c8-9a2d-b6aa8962b5db",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 23151,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [62.229610443115234, 1.4191508293151855, 37.59327697753906],
+				"max": [62.445072174072266, 1.531681776046753, 37.908775329589844]
+			}
+		},
+		{
+			"id": "frn_57057c54-5f5d-4210-9bd4-b8fbee263dde",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 24243,
+			"vertexCount": 468,
+			"bounds": {
+				"min": [62.22960662841797, 1.3016705513000488, 37.5932731628418],
+				"max": [62.377525329589844, 1.4141818284988403, 37.72792434692383]
+			}
+		},
+		{
+			"id": "frn_534f525e-e422-4196-81c1-1a290f04b1a2",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 24711,
+			"vertexCount": 204,
+			"bounds": {
+				"min": [57.10310363769531, -0.0574323832988739, 38.637874603271484],
+				"max": [63.6604118347168, 0.01651216484606266, 41.72791290283203]
+			}
+		},
+		{
+			"id": "frn_73eae976-ccbb-4a58-a29a-a51726c13092",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 24915,
+			"vertexCount": 120,
+			"bounds": {
+				"min": [55.54499053955078, -0.0876135304570198, 36.384952545166016],
+				"max": [61.252601623535156, 0.023875784128904343, 43.66667556762695]
+			}
+		},
+		{
+			"id": "frn_6b18cdf2-bbec-47dd-a618-b9945e3fa29c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 25035,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [54.121036529541016, 1.38181734085083, 39.02173614501953],
+				"max": [55.39593505859375, 1.4049235582351685, 40.25607681274414]
+			}
+		},
+		{
+			"id": "frn_a9ea61b4-e980-4c93-8192-eb63c0705e37",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 25119,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [55.191314697265625, 1.3361092805862427, 39.05729293823242],
+				"max": [55.48303985595703, 1.4486141204833984, 39.344913482666016]
+			}
+		},
+		{
+			"id": "frn_0459dea1-8f1a-425f-95b8-654df8b4fd41",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 26211,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [54.96600341796875, -0.012110019102692604, 37.53078842163086],
+				"max": [54.98357391357422, 0.12504185736179352, 37.54835891723633]
+			}
+		},
+		{
+			"id": "frn_91c779a4-abbb-4539-b7a1-88a8cd1b7273",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 26295,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [55.19131088256836, 1.21985924243927, 39.057289123535156],
+				"max": [55.483036041259766, 1.3323644399642944, 39.34490966796875]
+			}
+		},
+		{
+			"id": "frn_de586b56-f26b-444e-abc3-2e4aa935a887",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27387,
+			"vertexCount": 102,
+			"bounds": {
+				"min": [52.578765869140625, -0.10259322077035904, 39.18186569213867],
+				"max": [56.796234130859375, -0.04425317049026489, 41.3037109375]
+			}
+		},
+		{
+			"id": "frn_0019c047-958e-4f58-ad97-367f4a157a5c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27489,
+			"vertexCount": 174,
+			"bounds": {
+				"min": [50.988861083984375, -0.12038704752922058, 38.096126556396484],
+				"max": [56.25564193725586, -0.021208029240369797, 40.200992584228516]
+			}
+		},
+		{
+			"id": "frn_d94203d8-9c41-4be0-8c99-38aac48ecc1f",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27663,
+			"vertexCount": 69,
+			"bounds": {
+				"min": [51.16142654418945, -0.12464883178472519, 39.821495056152344],
+				"max": [51.69886016845703, -0.11333214491605759, 40.253517150878906]
+			}
+		},
+		{
+			"id": "frn_5a3ab2bb-f9a4-4a9d-bd4a-e425c4047e31",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27732,
+			"vertexCount": 45,
+			"bounds": {
+				"min": [45.95182418823242, -0.24123062193393707, 39.284339904785156],
+				"max": [49.073089599609375, -0.1011500433087349, 40.732627868652344]
+			}
+		},
+		{
+			"id": "frn_8d64b87f-13ae-4e0c-b5e9-9858cbe245b8",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27777,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [61.00381088256836, -0.11463861167430878, 46.13677215576172],
+				"max": [61.0188102722168, 0.08536307513713837, 46.15119934082031]
+			}
+		},
+		{
+			"id": "frn_e7352205-b13a-4a3e-82d3-27db20512ca5",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 27885,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [60.894813537597656, 1.3101444244384766, 44.221893310546875],
+				"max": [61.209083557128906, 1.4226642847061157, 44.42180252075195]
+			}
+		},
+		{
+			"id": "frn_f72b76d7-2db8-4ef2-bde6-f90444bdbd02",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 28977,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [60.66625213623047, -0.11457935720682144, 45.7589111328125],
+				"max": [60.68088150024414, 0.08542238920927048, 45.773860931396484]
+			}
+		},
+		{
+			"id": "frn_15568a1a-10aa-4d21-9647-986201842254",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 29085,
+			"vertexCount": 228,
+			"bounds": {
+				"min": [60.95986557006836, 0.39081746339797974, 46.32887268066406],
+				"max": [61.01045227050781, 0.5389692187309265, 46.47132110595703]
+			}
+		},
+		{
+			"id": "frn_a045b900-7c01-4975-b6dd-af76778fd127",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 29313,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [61.340904235839844, -0.11469799280166626, 46.51406478881836],
+				"max": [61.35590362548828, 0.08530379086732864, 46.52848815917969]
+			}
+		},
+		{
+			"id": "frn_0addfd74-016e-4271-a9f1-1600a0ba4afd",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 29421,
+			"vertexCount": 228,
+			"bounds": {
+				"min": [60.95987319946289, 0.573967456817627, 46.32887649536133],
+				"max": [61.010459899902344, 0.7221192121505737, 46.47132873535156]
+			}
+		},
+		{
+			"id": "frn_d1c2d677-cb4a-4275-841d-765540be33b7",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 29649,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [60.89480972290039, 1.193894386291504, 44.22188949584961],
+				"max": [61.20907974243164, 1.3064143657684326, 44.42179870605469]
+			}
+		},
+		{
+			"id": "frn_5ecc4ea6-215f-4ce8-91b1-9b4f00bbd42c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 30741,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [61.67799377441406, -0.11475750803947449, 46.891353607177734],
+				"max": [61.6929931640625, 0.08524426817893982, 46.90578079223633]
+			}
+		},
+		{
+			"id": "frn_2cd68d19-37ce-49be-9516-2f481767e282",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 30849,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [60.3201904296875, -0.11452824622392654, 45.48769760131836],
+				"max": [60.3351936340332, 0.08547350019216537, 45.50212478637695]
+			}
+		},
+		{
+			"id": "frn_158b9b8d-7698-4373-a955-4eb0a3c1f13e",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 30957,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [60.967315673828125, 0.5414654612541199, 46.35177230834961],
+				"max": [61.00300598144531, 0.5714712142944336, 46.44842529296875]
+			}
+		},
+		{
+			"id": "frn_7c5f3d6e-47d8-4e6a-8a65-4f125e640263",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 30993,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [62.014617919921875, -0.11481713503599167, 47.268070220947266],
+				"max": [62.02924728393555, 0.08518460392951965, 47.28302001953125]
+			}
+		},
+		{
+			"id": "frn_d77b6536-4f04-4b3c-ba9a-f1c66a4b5d33",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31101,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [60.968475341796875, -0.11040621250867844, 46.3907356262207],
+				"max": [60.98101043701172, 0.7096201777458191, 46.40267562866211]
+			}
+		},
+		{
+			"id": "frn_de4ba254-ba16-436f-8e1b-c736ff23018d",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31209,
+			"vertexCount": 30,
+			"bounds": {
+				"min": [62.00658416748047, -0.05258667469024658, 41.744327545166016],
+				"max": [63.03400802612305, -0.032771769911050797, 43.73978805541992]
+			}
+		},
+		{
+			"id": "frn_e35eb15e-7b7b-44f0-b74f-ba86a4d3379e",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31239,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [58.72332000732422, 0.8251026272773743, 45.3713493347168],
+				"max": [58.91883087158203, 0.8323495388031006, 45.83411407470703]
+			}
+		},
+		{
+			"id": "frn_9ceb505d-7b11-4bf7-901c-f4db406db654",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31323,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [58.72331237792969, 0.533027708530426, 45.371341705322266],
+				"max": [58.918819427490234, 0.5402746200561523, 45.8341064453125]
+			}
+		},
+		{
+			"id": "frn_085cbcf7-ea68-49c8-aec1-e194280b3d7b",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31407,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [59.94025421142578, -0.11447843164205551, 45.26499557495117],
+				"max": [59.95525360107422, 0.08552331477403641, 45.279422760009766]
+			}
+		},
+		{
+			"id": "frn_351e5800-c774-457f-8709-5b545b106139",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31515,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [58.72898483276367, 0.767426609992981, 45.4171028137207],
+				"max": [58.843475341796875, 0.783602774143219, 45.8320198059082]
+			}
+		},
+		{
+			"id": "frn_551ed3a9-fdba-40a5-9fa4-5f189b95708e",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31599,
+			"vertexCount": 312,
+			"bounds": {
+				"min": [57.83479690551758, 0.03265680745244026, 44.911075592041016],
+				"max": [62.04940414428711, 0.03848595544695854, 47.2756462097168]
+			}
+		},
+		{
+			"id": "frn_264eed71-8501-432c-845d-3b0b220f4e3e",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 31911,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [59.5338134765625, -0.11443082988262177, 45.09542465209961],
+				"max": [59.54881286621094, 0.08557090163230896, 45.10984802246094]
+			}
+		},
+		{
+			"id": "frn_e8a0eaed-e148-4a20-a1c2-b78beda053b2",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 32019,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [58.90650177001953, 0.5320501923561096, 45.27415466308594],
+				"max": [59.04692459106445, 0.8445523977279663, 45.392494201660156]
+			}
+		},
+		{
+			"id": "frn_3814eae3-27f6-4905-be4a-cae117c1a2a8",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33111,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [59.10825729370117, -0.1143864095211029, 44.98206329345703],
+				"max": [59.123260498046875, 0.08561532944440842, 44.99648666381836]
+			}
+		},
+		{
+			"id": "frn_ed4738b5-2662-4a45-9d1d-e6c49c7d50f1",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33219,
+			"vertexCount": 636,
+			"bounds": {
+				"min": [57.826271057128906, -0.017343172803521156, 44.91107177734375],
+				"max": [62.04940414428711, 0.08823666721582413, 47.2756462097168]
+			}
+		},
+		{
+			"id": "frn_f7e10551-4b64-438d-a378-53575229a98a",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33855,
+			"vertexCount": 6,
+			"bounds": {
+				"min": [58.9149169921875, -0.09451977163553238, 43.130516052246094],
+				"max": [59.20159912109375, -0.08978477120399475, 43.49959945678711]
+			}
+		},
+		{
+			"id": "frn_ec526dc0-ba4f-49aa-ba0a-7048c3b2c24c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33861,
+			"vertexCount": 6,
+			"bounds": {
+				"min": [59.414066314697266, -0.05486811324954033, 40.746131896972656],
+				"max": [59.67829895019531, -0.04978339746594429, 41.125980377197266]
+			}
+		},
+		{
+			"id": "frn_b9578154-593d-4b97-b15e-92a098502193",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33867,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [58.671321868896484, -0.11434586346149445, 44.926971435546875],
+				"max": [58.68632125854492, 0.08565586060285568, 44.94139862060547]
+			}
+		},
+		{
+			"id": "frn_e0e8e221-dfb0-410f-9473-0b6537114527",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 33975,
+			"vertexCount": 228,
+			"bounds": {
+				"min": [58.62003707885742, 0.4526650905609131, 45.975364685058594],
+				"max": [58.75981903076172, 0.6008177995681763, 46.034080505371094]
+			}
+		},
+		{
+			"id": "frn_9620056c-9259-473f-b6c9-70316e9c8979",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 34203,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [58.04335021972656, -0.11430138349533081, 45.01404571533203],
+				"max": [58.058349609375, 0.08570031076669693, 45.028472900390625]
+			}
+		},
+		{
+			"id": "frn_ee363600-e460-44e0-abd9-2e84f1d456d3",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 34311,
+			"vertexCount": 72,
+			"bounds": {
+				"min": [58.738765716552734, 0.2265707403421402, 45.774314880371094],
+				"max": [58.813392639160156, 0.47657954692840576, 45.85694122314453]
+			}
+		},
+		{
+			"id": "frn_caa66cec-5a38-4e03-9aaf-859fa0db8307",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 34383,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [58.35346603393555, -0.11431997269392014, 44.92999267578125],
+				"max": [58.368465423583984, 0.0856817364692688, 44.94441604614258]
+			}
+		},
+		{
+			"id": "frn_1cf29f0d-f0ce-4b72-8936-d49d3d922cae",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 34491,
+			"vertexCount": 780,
+			"bounds": {
+				"min": [58.25001525878906, 1.2097686529159546, 43.672889709472656],
+				"max": [58.42479705810547, 1.3222898244857788, 43.89547348022461]
+			}
+		},
+		{
+			"id": "frn_28cc1683-216a-4da5-9a67-2ed1366b11c6",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 35271,
+			"vertexCount": 108,
+			"bounds": {
+				"min": [58.69964599609375, -0.13180038332939148, 45.837158203125],
+				"max": [58.734683990478516, 0.8460785746574402, 45.87049102783203]
+			}
+		},
+		{
+			"id": "frn_229ab7a9-0b90-41d0-9dc0-761e183e4ac3",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 35379,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [58.48687744140625, 0.7165817618370056, 45.338069915771484],
+				"max": [58.762203216552734, 0.8290892243385315, 45.63957595825195]
+			}
+		},
+		{
+			"id": "frn_d5eabf35-c755-4e76-b680-321130caf29b",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 36471,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [58.221168518066406, 1.3272687196731567, 43.580780029296875],
+				"max": [58.424800872802734, 1.4397996664047241, 43.895477294921875]
+			}
+		},
+		{
+			"id": "frn_d247761d-c688-4dc3-b500-f061b4852845",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 37563,
+			"vertexCount": 72,
+			"bounds": {
+				"min": [58.5024299621582, 0.8415815234184265, 45.342891693115234],
+				"max": [58.7661247253418, 0.891594409942627, 45.644447326660156]
+			}
+		},
+		{
+			"id": "frn_e3d6482f-dda7-472b-8f01-e6e6337408a2",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 37635,
+			"vertexCount": 780,
+			"bounds": {
+				"min": [56.79216766357422, 1.2519890069961548, 42.426944732666016],
+				"max": [56.958740234375, 1.3645094633102417, 42.646034240722656]
+			}
+		},
+		{
+			"id": "frn_ec6bfc39-8266-4ef6-a663-dc7d532d4c00",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38415,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [56.69230651855469, 1.4022612571716309, 42.127925872802734],
+				"max": [56.84488296508789, 1.4131430387496948, 42.69472885131836]
+			}
+		},
+		{
+			"id": "frn_26d11690-7e9c-4160-8b0f-de27640f391c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38475,
+			"vertexCount": 252,
+			"bounds": {
+				"min": [55.19124984741211, 0.13876357674598694, 41.38654327392578],
+				"max": [55.25891876220703, 0.33877190947532654, 41.462425231933594]
+			}
+		},
+		{
+			"id": "frn_a3052c8d-8634-4aae-b3e4-fa813724b147",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38727,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [56.69230651855469, 1.43838632106781, 42.127925872802734],
+				"max": [56.84488296508789, 1.449268102645874, 42.69472885131836]
+			}
+		},
+		{
+			"id": "frn_00f54b12-e03b-4cf1-86c4-ede3b89259ac",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38787,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [55.10280990600586, -0.07632238417863846, 41.28840637207031],
+				"max": [55.37614440917969, 0.13877511024475098, 41.56174087524414]
+			}
+		},
+		{
+			"id": "frn_fc14397d-bff5-4704-a9f5-c8818689cdb4",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38871,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [56.76763916015625, 1.389046311378479, 42.601810455322266],
+				"max": [56.791263580322266, 1.5586239099502563, 42.62543487548828]
+			}
+		},
+		{
+			"id": "frn_a9470ddd-d117-4679-8500-34bc39e0e9c4",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 38955,
+			"vertexCount": 1092,
+			"bounds": {
+				"min": [56.76884078979492, 1.3694889545440674, 42.333282470703125],
+				"max": [56.958744049072266, 1.4820188283920288, 42.64603805541992]
+			}
+		},
+		{
+			"id": "frn_1342596c-fa87-4a92-8f04-cffda4934e5b",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 40047,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [56.722747802734375, 1.350777506828308, 42.15654754638672],
+				"max": [56.75480270385742, 1.500788688659668, 42.266937255859375]
+			}
+		},
+		{
+			"id": "frn_3698fcde-8695-421a-b784-d123b53d3662",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 40083,
+			"vertexCount": 120,
+			"bounds": {
+				"min": [56.78669357299805, -0.13695074617862701, 46.934696197509766],
+				"max": [57.106414794921875, -0.11754624545574188, 47.809425354003906]
+			}
+		},
+		{
+			"id": "frn_fb06b81c-4393-4cab-b0da-a300646798b5",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 40203,
+			"vertexCount": 15,
+			"bounds": {
+				"min": [52.73633575439453, -0.1422070860862732, 46.20062255859375],
+				"max": [56.68579864501953, -0.11417295038700104, 47.1762809753418]
+			}
+		},
+		{
+			"id": "frn_adc6a98b-a909-4a13-9158-82a72de6cfca",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 40218,
+			"vertexCount": 2376,
+			"bounds": {
+				"min": [49.39405059814453, -0.1318424642086029, 38.7882194519043],
+				"max": [57.979122161865234, -0.0500129833817482, 44.64118576049805]
+			}
+		},
+		{
+			"id": "brid_42032bf9-a23f-4ee9-97da-db0307bc795e",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 42594,
+			"vertexCount": 72,
+			"bounds": {
+				"min": [55.13350154593749, -0.19356570207584056, 49.65999843639602],
+				"max": [58.891875174121594, 2.181970001708425, 53.19155016952335]
+			}
+		},
+		{
+			"id": "brid_cf3122ad-2e2b-437e-a15f-bbc26491765f",
+			"name": "横断歩道橋",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 42666,
+			"vertexCount": 486,
+			"bounds": {
+				"min": [36.73853771029724, -0.7818178107811278, 35.71553419931158],
+				"max": [77.35639186773507, 3.882354837331672, 50.50199122513051]
+			}
+		},
+		{
+			"id": "brid_a554e4c8-ccd0-4f38-8bad-3654500224b9",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 43152,
+			"vertexCount": 126,
+			"bounds": {
+				"min": [36.17032255447564, -0.22377369564970095, 35.891112162384374],
+				"max": [49.360440176895196, 2.1646723623971624, 43.118004229496165]
+			}
+		},
+		{
+			"id": "brid_6f7b39cd-b7bd-43a5-85ee-1c2d5237b350",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 43278,
+			"vertexCount": 429,
+			"bounds": {
+				"min": [49.3091106735574, -0.03018812058229514, 36.35963345123476],
+				"max": [64.406395690528, 1.809359847276621, 42.10055705494155]
+			}
+		},
+		{
+			"id": "brid_3c670889-a497-47a6-bc88-15f1ff162c78",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 43707,
+			"vertexCount": 3801,
+			"bounds": {
+				"min": [51.66329348750416, -0.8000650606622592, 39.35280312710745],
+				"max": [72.77804926080292, 3.0849610814774806, 50.848256960244306]
+			}
+		},
+		{
+			"id": "brid_82c86037-30b8-4b16-8e9d-fb5eb1042648",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 47508,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [47.9344858903754, 1.6080670792252256, 54.616750490164165],
+				"max": [51.69449857729857, 4.358263372551601, 58.30272256793546]
+			}
+		},
+		{
+			"id": "stair-5-1",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 47544,
+			"vertexCount": 120,
+			"bounds": {
+				"min": [66.875, 0.0275418758392334, 46],
+				"max": [68.125, 0.7666451334953308, 46.75]
+			}
+		}
+	],
+	"binaries": {
+		"buildings": {
+			"file": "buildings.bin",
+			"byteOrder": "little-endian",
+			"strideBytes": 16,
+			"topology": "triangles",
+			"position": {
+				"type": "uint16",
+				"components": 3,
+				"offset": 0
+			},
+			"normal": {
+				"type": "int8",
+				"components": 3,
+				"offset": 6
+			},
+			"uv": {
+				"type": "uint16",
+				"components": 2,
+				"offset": 10,
+				"origin": "top-left"
+			},
+			"building": {
+				"type": "uint16",
+				"offset": 14
+			}
+		}
+	}
+}
