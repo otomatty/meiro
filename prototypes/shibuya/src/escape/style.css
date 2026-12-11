@@ -1,0 +1,130 @@
+#escape {
+	--paper: #e2ecf4;
+	--panel: #101923;
+	position: fixed;
+	inset: 0;
+	color: var(--paper);
+	pointer-events: none;
+}
+
+#escape [hidden] {
+	display: none;
+}
+
+#escape button {
+	padding: 0.5em 0.9em;
+	border: 1px solid #71889b;
+	color: inherit;
+	background: #223243;
+	font: inherit;
+	cursor: pointer;
+}
+
+#escape button:focus-visible,
+#escape button:hover {
+	background: #344a60;
+}
+
+.escape-hud {
+	position: absolute;
+	top: 0.8em;
+	right: 0.8em;
+	display: grid;
+	gap: 0.1em;
+	padding: 0.6em 1em;
+	background: rgb(12 20 30 / 88%);
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.escape-hud strong {
+	font-size: 1.8em;
+	line-height: 1.2;
+}
+
+.escape-prompt,
+.escape-notice {
+	position: absolute;
+	left: 50%;
+	max-width: min(32em, 82vw);
+	width: max-content;
+	margin: 0;
+	padding: 0.5em 0.8em;
+	transform: translateX(-50%);
+	background: rgb(12 20 30 / 92%);
+	text-align: center;
+}
+
+.escape-prompt {
+	bottom: 7em;
+}
+
+.escape-notice {
+	top: 1.2em;
+}
+
+.escape-reading {
+	position: absolute;
+	right: 0;
+	bottom: 2.8em;
+	left: 0;
+	box-sizing: border-box;
+	width: min(39em, 86vw);
+	max-height: 75vh;
+	margin: auto;
+	padding: 1em 1.4em;
+	overflow: auto;
+	border: 1px solid #536779;
+	background: var(--panel);
+	pointer-events: auto;
+}
+
+.escape-reading p {
+	margin: 0 0 0.8em;
+}
+
+.escape-reading canvas {
+	width: auto;
+	height: min(11em, 32vh);
+	margin: 0 auto 0.5em;
+	cursor: auto;
+}
+
+.escape-fade,
+.escape-screen {
+	position: absolute;
+	inset: 0;
+}
+
+.escape-fade {
+	background: #000;
+}
+
+.escape-screen {
+	display: grid;
+	place-items: center;
+	background: rgb(5 10 18 / 77%);
+	pointer-events: auto;
+}
+
+.escape-screen section {
+	width: min(24em, 82vw);
+	padding: 1.4em 0.8em;
+	border-block: 1px solid #5a6d80;
+	background: var(--panel);
+	text-align: center;
+}
+
+.escape-screen h1 {
+	margin: 0 0 0.65em;
+	font-size: clamp(1.6em, 4vw, 2.5em);
+	letter-spacing: 0.08em;
+}
+
+.escape-screen fieldset {
+	display: inline-flex;
+	gap: 1em;
+	margin: 0;
+	padding: 0.25em 1em 0.6em;
+	border: 1px solid #536779;
+}

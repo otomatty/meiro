@@ -1,0 +1,391 @@
+{
+	"quantization": {
+		"min": [-2.7978641986846924, -0.8711962699890137, -3.1371826972828],
+		"max": [41.44124984741211, 6.199835777282715, 44.05558776855469]
+	},
+	"atlas": {
+		"file": "atlas.png",
+		"width": 1024,
+		"height": 2048
+	},
+	"buildings": [
+		{
+			"id": "bldg_dd896242-2859-4439-aeff-a6ecc2c893c6",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 3.8,
+			"storeys": null,
+			"firstVertex": 0,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [6.758617877960205, -0.21887288987636566, 9.659740447998047],
+				"max": [10.455102920532227, 1.1018832921981812, 13.243790626525879]
+			}
+		},
+		{
+			"id": "bldg_daee952e-280e-488a-b073-f1cc2a0b1320",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 3.6,
+			"storeys": null,
+			"firstVertex": 60,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [32.13705825805664, -0.13054043054580688, 14.290022850036621],
+				"max": [33.02177047729492, 1.2954021692276, 14.869254112243652]
+			}
+		},
+		{
+			"id": "bldg_d8bddbaf-1f8b-4cda-8604-4d141d61b32b",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 3.8,
+			"storeys": null,
+			"firstVertex": 96,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [28.222084045410156, -0.07868817821145058, 3.404247283935547],
+				"max": [29.446813583374023, 1.154038667678833, 4.762638092041016]
+			}
+		},
+		{
+			"id": "bldg_a4e27670-5674-4902-bbd5-51c0f5084ee9",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": null,
+			"storeys": null,
+			"firstVertex": 132,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [1.6202894449234009, -0.06782155483961105, 15.208685874938965],
+				"max": [3.9210245609283447, 0.8518033623695374, 16.289154052734375]
+			}
+		},
+		{
+			"id": "bldg_82053eb7-7257-4721-8f91-afdc5ceb3fe5",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 3.9,
+			"storeys": null,
+			"firstVertex": 216,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [23.43878173828125, -0.1933971643447876, 7.881058692932129],
+				"max": [25.962671279907227, 0.8723211884498596, 11.165169715881348]
+			}
+		},
+		{
+			"id": "bldg_5db01781-54dc-4dbb-b392-cae3696fe8e2",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 6.4,
+			"storeys": null,
+			"firstVertex": 252,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [15.722570419311523, -0.22186706960201263, 7.2317352294921875],
+				"max": [18.319068908691406, 1.7011407613754272, 12.677330017089844]
+			}
+		},
+		{
+			"id": "bldg_5369333e-5975-493a-b05d-b341800715c2",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 11.6,
+			"storeys": null,
+			"firstVertex": 336,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [6.223057270050049, -0.14096584543585777, 14.814554214477539],
+				"max": [11.00208568572998, 3.2265818119049072, 17.279085159301758]
+			}
+		},
+		{
+			"id": "bldg_20234796-412f-494e-b712-f3f7d6e3197b",
+			"kind": "building",
+			"name": "渋谷警察署渋谷駅前交番",
+			"usage": "不明",
+			"height": 11.6,
+			"storeys": null,
+			"firstVertex": 420,
+			"vertexCount": 360,
+			"bounds": {
+				"min": [11.954792022705078, -0.306670606136322, 5.039103984832764],
+				"max": [20.041006088256836, 3.9723222255706787, 18.980762481689453]
+			}
+		},
+		{
+			"id": "bldg_d7fb4726-719f-47a1-a94f-4d0a1e89a2e0",
+			"kind": "building",
+			"name": "渋谷駅",
+			"usage": "運輸倉庫施設",
+			"height": 19.1,
+			"storeys": 2,
+			"firstVertex": 780,
+			"vertexCount": 2766,
+			"bounds": {
+				"min": [10.878137588500977, -0.8711962699890137, 19.041034698486328],
+				"max": [35.7970085144043, 6.1518120765686035, 44.05558776855469]
+			}
+		},
+		{
+			"id": "bldg_9eb9d082-8768-4bbb-9142-b115e2c8a445",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 19.4,
+			"storeys": null,
+			"firstVertex": 3546,
+			"vertexCount": 48,
+			"bounds": {
+				"min": [28.23194122314453, -0.405160516500473, 22.421173095703125],
+				"max": [33.02113723754883, 6.199835777282715, 26.274309158325195]
+			}
+		},
+		{
+			"id": "bldg_9b0ce3b9-6e8c-4bf9-a86b-4f48e326b324",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 16.1,
+			"storeys": null,
+			"firstVertex": 3594,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [1.1570308208465576, -0.11369658261537552, 20.118425369262695],
+				"max": [16.343645095825195, 4.276364803314209, 24.652652740478516]
+			}
+		},
+		{
+			"id": "bldg_4103682d-632a-47e1-999e-9b4ec8830aa1",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 11.4,
+			"storeys": null,
+			"firstVertex": 3654,
+			"vertexCount": 84,
+			"bounds": {
+				"min": [10.737943649291992, -0.11696935445070267, 22.85760498046875],
+				"max": [16.05191421508789, 2.592012405395508, 26.621641159057617]
+			}
+		},
+		{
+			"id": "bldg_3295eb79-b8e0-4eb9-9bd3-dd8d75da4561",
+			"kind": "building",
+			"name": null,
+			"usage": "その他",
+			"height": 10,
+			"storeys": null,
+			"firstVertex": 3738,
+			"vertexCount": 144,
+			"bounds": {
+				"min": [-2.7978641986846924, -0.18832502514123917, 24.75160026550293],
+				"max": [12.464645385742188, 2.676352024078369, 33.46186065673828]
+			}
+		},
+		{
+			"id": "frn_8b106849-a60c-4de8-bf24-44c574468a42",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 3882,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [35.72959518432617, 0.30021125078201294, 4.296817779541016],
+				"max": [35.786231994628906, 1.0502175092697144, 4.3672285079956055]
+			}
+		},
+		{
+			"id": "frn_d454aa13-0b1a-4d44-9a59-306f074531ad",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 3918,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [36.218502044677734, 0.3001640737056732, 4.545132160186768],
+				"max": [36.27513885498047, 1.0501705408096313, 4.615542888641357]
+			}
+		},
+		{
+			"id": "frn_d0eb1f8f-4ee9-4d5b-ae52-3716ff058de4",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 3954,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [35.86590576171875, 0.30018091201782227, 4.672921657562256],
+				"max": [35.92253875732422, 1.0501872301101685, 4.743332386016846]
+			}
+		},
+		{
+			"id": "frn_aba314f3-664a-44c7-a177-4fce0fcbe705",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 3990,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [35.33015060424805, 1.0626417398452759, 3.926018238067627],
+				"max": [36.692413330078125, 1.087742567062378, 4.913866996765137]
+			}
+		},
+		{
+			"id": "frn_4f09aaf5-f1e0-44b3-98f0-c24db045bb59",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4026,
+			"vertexCount": 708,
+			"bounds": {
+				"min": [37.25450134277344, 0.455186665058136, 4.356283187866211],
+				"max": [37.598567962646484, 0.6373762488365173, 4.489960193634033]
+			}
+		},
+		{
+			"id": "frn_33542666-5034-47a3-9e04-5e298d50d63c",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4734,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [37.267906188964844, 0.5402372479438782, 4.360326290130615],
+				"max": [37.59199142456055, 0.5454531311988831, 4.482682228088379]
+			}
+		},
+		{
+			"id": "frn_b6aa8281-3201-4a34-b2f2-f1d1d7431a59",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4794,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [36.082191467285156, 0.3001944124698639, 4.169028282165527],
+				"max": [36.13882827758789, 1.0502007007598877, 4.239439010620117]
+			}
+		},
+		{
+			"id": "frn_43f811ce-2721-4740-872c-3ce8b016b034",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4830,
+			"vertexCount": 36,
+			"bounds": {
+				"min": [37.23731231689453, 0.36768391728401184, 4.32355260848999],
+				"max": [37.61547088623047, 0.44270676374435425, 4.521862030029297]
+			}
+		},
+		{
+			"id": "frn_ea3fc282-d753-4b46-ab90-5ae53b04284e",
+			"kind": "furniture",
+			"name": null,
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4866,
+			"vertexCount": 198,
+			"bounds": {
+				"min": [28.428600311279297, 0.04169329255819321, 1.2218718528747559],
+				"max": [41.44124984741211, 0.5192660093307495, 9.333312034606934]
+			}
+		},
+		{
+			"id": "brid_95680199-7365-41de-a5b7-9275321fe8bf",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 5064,
+			"vertexCount": 594,
+			"bounds": {
+				"min": [13.846742524959211, -0.1239941615956539, -3.1371826972828],
+				"max": [26.006281423784266, 4.106318717341807, 28.163460242741948]
+			}
+		},
+		{
+			"id": "brid_a4d3aa47-8095-4c24-99e2-80202b230bc1",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 5658,
+			"vertexCount": 18,
+			"bounds": {
+				"min": [1.0366698966749794, 2.732490102569221, 22.453150788024832],
+				"max": [1.5676039257458818, 3.482644296667207, 24.524935659084317]
+			}
+		},
+		{
+			"id": "brid_3ecb17d8-f306-4dff-9a0a-5187e9ffb82c",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 5676,
+			"vertexCount": 33,
+			"bounds": {
+				"min": [-0.8198722182589329, 1.1000378171241714, 32.286774921212874],
+				"max": [4.5359904966230875, 1.6383727396285632, 41.683720455324]
+			}
+		}
+	],
+	"binaries": {
+		"buildings": {
+			"file": "buildings.bin",
+			"byteOrder": "little-endian",
+			"strideBytes": 16,
+			"topology": "triangles",
+			"position": {
+				"type": "uint16",
+				"components": 3,
+				"offset": 0
+			},
+			"normal": {
+				"type": "int8",
+				"components": 3,
+				"offset": 6
+			},
+			"uv": {
+				"type": "uint16",
+				"components": 2,
+				"offset": 10,
+				"origin": "top-left"
+			},
+			"building": {
+				"type": "uint16",
+				"offset": 14
+			}
+		}
+	}
+}

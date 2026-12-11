@@ -1,0 +1,321 @@
+{
+	"quantization": {
+		"min": [-13.517285973417144, -1.388708637178997, 32.05592727661133],
+		"max": [39.08024152588684, 11.891148567199707, 76.93938446044922]
+	},
+	"atlas": {
+		"file": "atlas.png",
+		"width": 1024,
+		"height": 1024
+	},
+	"buildings": [
+		{
+			"id": "bldg_e82b2cff-d080-4995-80b7-5df6870aadfd",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 17.7,
+			"storeys": null,
+			"firstVertex": 0,
+			"vertexCount": 294,
+			"bounds": {
+				"min": [16.818132400512695, -0.6432843208312988, 41.33530807495117],
+				"max": [22.357301712036133, 5.026432037353516, 47.7220344543457]
+			}
+		},
+		{
+			"id": "bldg_e3407760-5c5a-4ca9-b44d-d2e112038990",
+			"kind": "building",
+			"name": null,
+			"usage": "運輸倉庫施設",
+			"height": 15.1,
+			"storeys": 2,
+			"firstVertex": 294,
+			"vertexCount": 420,
+			"bounds": {
+				"min": [19.600446701049805, -0.6662689447402954, 40.42793273925781],
+				"max": [24.272491455078125, 4.798931121826172, 46.50886917114258]
+			}
+		},
+		{
+			"id": "bldg_5e342582-90bd-4497-b851-648330ac5704",
+			"kind": "building",
+			"name": null,
+			"usage": "運輸倉庫施設",
+			"height": 14,
+			"storeys": 2,
+			"firstVertex": 714,
+			"vertexCount": 264,
+			"bounds": {
+				"min": [30.210859298706055, -0.9203643202781677, 39.805503845214844],
+				"max": [36.633419036865234, 3.1227304935455322, 47.58618927001953]
+			}
+		},
+		{
+			"id": "bldg_3fde5d0f-72c7-48cd-b65b-66714d0d1e57",
+			"kind": "building",
+			"name": null,
+			"usage": "その他",
+			"height": 9.7,
+			"storeys": null,
+			"firstVertex": 978,
+			"vertexCount": 156,
+			"bounds": {
+				"min": [-2.6149401664733887, -0.010132074356079102, 32.05592727661133],
+				"max": [7.187356472015381, 2.80078387260437, 45.30241012573242]
+			}
+		},
+		{
+			"id": "bldg_1e7ccbe9-00e9-4756-bb12-bb123c5c3c1e",
+			"kind": "building",
+			"name": null,
+			"usage": "運輸倉庫施設",
+			"height": 13.6,
+			"storeys": 2,
+			"firstVertex": 1134,
+			"vertexCount": 876,
+			"bounds": {
+				"min": [20.089778900146484, -0.9068116545677185, 37.758018493652344],
+				"max": [32.07796859741211, 3.5381252765655518, 50.29204177856445]
+			}
+		},
+		{
+			"id": "bldg_fecc99b3-778d-429c-bb3c-1a69f758f663",
+			"kind": "building",
+			"name": null,
+			"usage": "不明",
+			"height": 5.4,
+			"storeys": null,
+			"firstVertex": 2010,
+			"vertexCount": 60,
+			"bounds": {
+				"min": [8.614900588989258, 0.4519039988517761, 66.89361572265625],
+				"max": [9.766719818115234, 2.99737548828125, 68.33106994628906]
+			}
+		},
+		{
+			"id": "bldg_d0a1fbb9-f4ca-4e3c-a3f9-5a2215c3239e",
+			"kind": "building",
+			"name": null,
+			"usage": "店舗等併用住宅",
+			"height": 26.3,
+			"storeys": 8,
+			"firstVertex": 2070,
+			"vertexCount": 378,
+			"bounds": {
+				"min": [4.331250190734863, 0.6205949783325195, 72.75538635253906],
+				"max": [8.55773639678955, 9.21194839477539, 76.47550201416016]
+			}
+		},
+		{
+			"id": "bldg_78e6445b-6df1-4211-a691-e830c2771d20",
+			"kind": "building",
+			"name": null,
+			"usage": "業務施設",
+			"height": 32.1,
+			"storeys": 8,
+			"firstVertex": 2448,
+			"vertexCount": 636,
+			"bounds": {
+				"min": [-0.29058197140693665, 0.7181463837623596, 68.5854721069336],
+				"max": [5.277899742126465, 11.290468215942383, 74.20904541015625]
+			}
+		},
+		{
+			"id": "bldg_74cfe17b-261e-49c0-8d6a-280ee37f2841",
+			"kind": "building",
+			"name": null,
+			"usage": "商業施設",
+			"height": 22.9,
+			"storeys": 6,
+			"firstVertex": 3084,
+			"vertexCount": 492,
+			"bounds": {
+				"min": [12.035839080810547, 0.3371681272983551, 71.91534423828125],
+				"max": [15.936212539672852, 7.810044288635254, 76.93938446044922]
+			}
+		},
+		{
+			"id": "bldg_2be4c3c5-ac49-4ca3-92fc-e17d4a02cfc4",
+			"kind": "building",
+			"name": null,
+			"usage": "文教厚生施設",
+			"height": 33.3,
+			"storeys": 9,
+			"firstVertex": 3576,
+			"vertexCount": 408,
+			"bounds": {
+				"min": [5.380216598510742, 0.4988294839859009, 69.18952178955078],
+				"max": [9.85468864440918, 11.891148567199707, 73.94144439697266]
+			}
+		},
+		{
+			"id": "brid_3ecb17d8-f306-4dff-9a0a-5187e9ffb82c",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 3984,
+			"vertexCount": 297,
+			"bounds": {
+				"min": [-2.492929371939745, 0.19479177133899483, 32.286785186295305],
+				"max": [7.435914714758768, 2.978995894462628, 45.35099731629111]
+			}
+		},
+		{
+			"id": "brid_3d90539c-7fa2-482a-a7f9-3ba7ed853d6a",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 4281,
+			"vertexCount": 3759,
+			"bounds": {
+				"min": [-0.8523770682560183, -1.388708637178997, 47.96496768048111],
+				"max": [30.39056248873155, 3.0455994237743518, 63.58460855746693]
+			}
+		},
+		{
+			"id": "brid_3c0cc5dc-3d27-4fa2-b527-2c4b4da79fac",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 8040,
+			"vertexCount": 1491,
+			"bounds": {
+				"min": [-13.517285973417144, -0.7103884447744342, 49.37415197464709],
+				"max": [30.27386835963355, 3.7510491233160224, 70.59659895592011]
+			}
+		},
+		{
+			"id": "brid_cf3122ad-2e2b-437e-a15f-bbc26491765f",
+			"name": "横断歩道橋",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 9531,
+			"vertexCount": 720,
+			"bounds": {
+				"min": [28.7115823503166, -0.7816015142146959, 45.612346337693126],
+				"max": [38.93438064779418, 3.638841799435397, 53.42036996054141]
+			}
+		},
+		{
+			"id": "brid_a554e4c8-ccd0-4f38-8bad-3654500224b9",
+			"name": "不明",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 10251,
+			"vertexCount": 15,
+			"bounds": {
+				"min": [36.17032255447564, -0.22354451745805548, 40.768168291819094],
+				"max": [39.08024152588684, 2.1647307752810043, 43.118004229496165]
+			}
+		},
+		{
+			"id": "stair-6-1",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 10266,
+			"vertexCount": 264,
+			"bounds": {
+				"min": [0.625, 0.6071694493293762, 57.75],
+				"max": [3.375, 2.2778160572052, 58.5]
+			}
+		},
+		{
+			"id": "stair-8-1",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 10530,
+			"vertexCount": 336,
+			"bounds": {
+				"min": [19.25, 0.29292577505111694, 62.625],
+				"max": [20, 2.33052396774292, 66.125]
+			}
+		},
+		{
+			"id": "stair-8-2",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 10866,
+			"vertexCount": 360,
+			"bounds": {
+				"min": [14.125, 0.11546139419078827, 60.75],
+				"max": [17.875, 2.330638885498047, 61.5]
+			}
+		},
+		{
+			"id": "stair-9-1",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11226,
+			"vertexCount": 336,
+			"bounds": {
+				"min": [6.25, 0.6745961904525757, 63.625],
+				"max": [7, 2.831080675125122, 67.125]
+			}
+		},
+		{
+			"id": "stair-9-2",
+			"name": "試作用の階段",
+			"kind": "bridge",
+			"usage": null,
+			"height": null,
+			"storeys": null,
+			"firstVertex": 11562,
+			"vertexCount": 360,
+			"bounds": {
+				"min": [7.25, 0.6272960305213928, 63.375],
+				"max": [8, 2.831061840057373, 67.125]
+			}
+		}
+	],
+	"binaries": {
+		"buildings": {
+			"file": "buildings.bin",
+			"byteOrder": "little-endian",
+			"strideBytes": 16,
+			"topology": "triangles",
+			"position": {
+				"type": "uint16",
+				"components": 3,
+				"offset": 0
+			},
+			"normal": {
+				"type": "int8",
+				"components": 3,
+				"offset": 6
+			},
+			"uv": {
+				"type": "uint16",
+				"components": 2,
+				"offset": 10,
+				"origin": "top-left"
+			},
+			"building": {
+				"type": "uint16",
+				"offset": 14
+			}
+		}
+	}
+}

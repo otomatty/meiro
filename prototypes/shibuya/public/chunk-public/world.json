@@ -1,0 +1,140 @@
+{
+	"version": 4,
+	"center": {
+		"latitude": 35.6595,
+		"longitude": 139.7005,
+		"height": 51.972927092923314
+	},
+	"metersPerUnit": 4,
+	"grid": {
+		"minEast": -300,
+		"maxNorth": 300,
+		"width": 600,
+		"height": 600,
+		"cellMeters": 1,
+		"pixelsPerMeter": 4
+	},
+	"ground": "ground.bin",
+	"deck": "deck.bin",
+	"terrain": {
+		"offset": -15.21882700920105,
+		"minHeight": -5.015682697296143,
+		"maxHeight": 20.091930389404297,
+		"elevatedCells": 7075
+	},
+	"chunks": [
+		{
+			"id": "c0_0",
+			"dir": "c0_0",
+			"minEast": -300,
+			"maxNorth": 300,
+			"size": 150
+		},
+		{
+			"id": "c1_0",
+			"dir": "c1_0",
+			"minEast": -150,
+			"maxNorth": 300,
+			"size": 150
+		},
+		{
+			"id": "c2_0",
+			"dir": "c2_0",
+			"minEast": 0,
+			"maxNorth": 300,
+			"size": 150
+		},
+		{
+			"id": "c3_0",
+			"dir": "c3_0",
+			"minEast": 150,
+			"maxNorth": 300,
+			"size": 150
+		},
+		{
+			"id": "c0_1",
+			"dir": "c0_1",
+			"minEast": -300,
+			"maxNorth": 150,
+			"size": 150
+		},
+		{
+			"id": "c1_1",
+			"dir": "c1_1",
+			"minEast": -150,
+			"maxNorth": 150,
+			"size": 150
+		},
+		{
+			"id": "c2_1",
+			"dir": "c2_1",
+			"minEast": 0,
+			"maxNorth": 150,
+			"size": 150
+		},
+		{
+			"id": "c3_1",
+			"dir": "c3_1",
+			"minEast": 150,
+			"maxNorth": 150,
+			"size": 150
+		},
+		{
+			"id": "c0_2",
+			"dir": "c0_2",
+			"minEast": -300,
+			"maxNorth": 0,
+			"size": 150
+		},
+		{
+			"id": "c1_2",
+			"dir": "c1_2",
+			"minEast": -150,
+			"maxNorth": 0,
+			"size": 150
+		},
+		{
+			"id": "c2_2",
+			"dir": "c2_2",
+			"minEast": 0,
+			"maxNorth": 0,
+			"size": 150
+		},
+		{
+			"id": "c3_2",
+			"dir": "c3_2",
+			"minEast": 150,
+			"maxNorth": 0,
+			"size": 150
+		},
+		{
+			"id": "c0_3",
+			"dir": "c0_3",
+			"minEast": -300,
+			"maxNorth": -150,
+			"size": 150
+		},
+		{
+			"id": "c1_3",
+			"dir": "c1_3",
+			"minEast": -150,
+			"maxNorth": -150,
+			"size": 150
+		},
+		{
+			"id": "c2_3",
+			"dir": "c2_3",
+			"minEast": 0,
+			"maxNorth": -150,
+			"size": 150
+		},
+		{
+			"id": "c3_3",
+			"dir": "c3_3",
+			"minEast": 150,
+			"maxNorth": -150,
+			"size": 150
+		}
+	],
+	"attribution": "国土交通省 Project PLATEAU「3D 都市モデル（東京都渋谷区）2025 年度」を加工して作成。\n標高: 国土地理院 標高タイル(DEM5A)を加工して使用。https://maps.gsi.go.jp/development/ichiran.html"
+}

@@ -1,0 +1,37 @@
+{
+	"name": "meiro",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"prepare": "vp config --no-agent",
+		"tokyo:build": "bun scripts/tokyo/build-shibuya.ts",
+		"tokyo:dev": "vp dev prototypes/shibuya --port 5180 --strictPort",
+		"tokyo:web": "vp build prototypes/shibuya",
+		"typecheck": "tsc -p tsconfig.prototype.json && tsc -p tsconfig.test.json && tsc -p tsconfig.node.json",
+		"check": "bun run typecheck && vp check && bun run lint:comments",
+		"lint:comments": "bun scripts/check-lint-comments.ts",
+		"format": "vp fmt",
+		"test": "vp test"
+	},
+	"dependencies": {
+		"postprocessing": "^6.39.6",
+		"three": "^0.187.0"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"@types/three": "^0.187.0",
+		"sharp": "^0.35.6",
+		"typescript": "^7.0.2",
+		"vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
+		"vite-plus": "1.4.0",
+		"vitest": "5.0.5"
+	},
+	"overrides": {
+		"vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
+		"vitest": "5.0.5"
+	},
+	"engines": {
+		"node": "^24.22.0"
+	},
+	"packageManager": "bun@1.4.4"
+}
