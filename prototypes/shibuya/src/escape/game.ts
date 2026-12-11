@@ -80,6 +80,7 @@ export function createEscapeGame(city: NonNullable<Awaited<ReturnType<typeof loa
 		if (run.phase === "play" && !event.repeat) audio.enable();
 		if (event.code === "KeyM" && !event.repeat) audio.toggleMute();
 		if (event.code === "Space") {
+			if (run.phase === "title" && document.activeElement?.matches("input, button, select, textarea") === true) return;
 			event.preventDefault();
 			if (event.repeat) return;
 			if (run.phase === "title") ui.start();

@@ -19,4 +19,13 @@ it("recognizes a missing local world manifest and the HTML fallback", () => {
 	expect(isMissingWorld("chunk/", 200, "text/html; charset=utf-8")).toBe(true);
 	expect(isMissingWorld("chunk/", 200, "application/json")).toBe(false);
 	expect(isMissingWorld("chunk-public/", 404, null)).toBe(false);
+	expect(isMissingWorld("chunk-public/", 200, "Text/HTML; charset=UTF-8")).toBe(false);
+});
+
+it.each([
+	["Text/HTML; charset=UTF-8", true],
+	["text/html ; charset=utf-8", true],
+	["text/html-extra; charset=utf-8", false],
+])("checks whether %s is the HTML fallback media type", (contentType, missing) => {
+	expect(isMissingWorld("chunk/", 200, contentType)).toBe(missing);
 });

@@ -70,8 +70,11 @@ export function demSampler(tiles: ReadonlyMap<string, Float32Array>, maxSearch: 
 		const top = Math.floor(y);
 		const dx = x - left;
 		const dy = y - top;
-		const north = sample(left, top) * (1 - dx) + sample(left + 1, top) * dx;
-		const south = sample(left, top + 1) * (1 - dx) + sample(left + 1, top + 1) * dx;
-		return north * (1 - dy) + south * dy;
+		const row = (rowY: number) => {
+			const west = sample(left, rowY);
+			return dx === 0 ? west : west * (1 - dx) + sample(left + 1, rowY) * dx;
+		};
+		const north = row(top);
+		return dy === 0 ? north : north * (1 - dy) + row(top + 1) * dy;
 	};
 }

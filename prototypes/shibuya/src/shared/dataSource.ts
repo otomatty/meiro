@@ -12,6 +12,7 @@ export function isMissingWorld(directory: ChunkDirectory, status: number, conten
 	// A static server may serve its HTML entry point in place of a missing manifest.
 	return (
 		directory === "chunk/" &&
-		(status === 404 || (status >= 200 && status < 300 && contentType?.startsWith("text/html") === true))
+		(status === 404 ||
+			(status >= 200 && status < 300 && contentType?.split(";", 1)[0]?.trim().toLowerCase() === "text/html"))
 	);
 }

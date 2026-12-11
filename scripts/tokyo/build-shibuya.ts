@@ -166,8 +166,9 @@ function attribution(): string {
 - [建築物モデル（渋谷区）LOD2・テクスチャ付き 3D Tiles](${DATASETS.bldg_lod2}tileset.json)
 - [道路モデル（渋谷区）LOD3 3D Tiles](${DATASETS.tran_lod3}tileset.json)
 - [都市設備モデル（渋谷区）LOD3 3D Tiles](${DATASETS.frn_lod3}tileset.json)
+- [橋梁モデル（渋谷区）LOD2 3D Tiles](${DATASETS.brid_lod2}tileset.json)
 
-元データは PLATEAU のデータ目録([https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets](https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets))の \`13113_bldg_lod2\`、\`13113_tran_lod3\`、\`13113_frn_lod3\` です。ライセンスと利用条件は [PLATEAU の案内](https://www.mlit.go.jp/plateau/start-guide/)と各データの配布ページに従います。
+元データは PLATEAU のデータ目録([https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets](https://api.plateauview.mlit.go.jp/datacatalog/plateau-datasets))の \`13113_bldg_lod2\`、\`13113_tran_lod3\`、\`13113_frn_lod3\`、\`13113_brid_lod2\` です。ライセンスと利用条件は [PLATEAU の案内](https://www.mlit.go.jp/plateau/start-guide/)と各データの配布ページに従います。
 
 ${ELEVATION_CREDIT}
 `;

@@ -66,12 +66,22 @@ it("updates the skirt bounds and preserves cutaway height and line-of-sight deci
 });
 
 it("round-trips ground height, kind and collision grids", () => {
-	const grid = { minEast: -1, maxNorth: 1, width: 2, height: 1 };
-	const ground = { heights: Float32Array.of(-0.75, 2), kinds: Uint8Array.of(3, 4), blocked: Uint8Array.of(0, 2) };
+	const grid = { minEast: -1, maxNorth: 1, width: 3, height: 1 };
+	const ground = {
+		heights: Float32Array.of(-0.75, 0, 2),
+		kinds: Uint8Array.of(3, 0, 4),
+		blocked: Uint8Array.of(0, 1, 2),
+	};
 	const bytes = writeGround(ground);
-	expect(bytes.byteLength).toBe(12);
+	expect(bytes.byteLength).toBe(18);
 	expect(readGround(bytes, grid)).toEqual(ground);
 	expect(() => readGround(bytes.subarray(1), grid)).toThrow("Invalid ground length");
+});
+
+it.each([NaN, Infinity, -Infinity])("rejects a non-finite ground height of %s", (height) => {
+	const grid = { minEast: 0, maxNorth: 0, width: 1, height: 1 };
+	const ground = { heights: Float32Array.of(height), kinds: Uint8Array.of(0), blocked: Uint8Array.of(0) };
+	expect(() => readGround(writeGround(ground), grid)).toThrow("Invalid ground height");
 });
 
 it("validates the world manifest and rejects missing or misplaced chunks", () => {

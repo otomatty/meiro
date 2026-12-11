@@ -36,3 +36,16 @@ it("interpolates across a tile edge and fills missing samples from the closest v
 	expect(sample(255.5, 0.25)).toBe(12.5);
 	expect(sample(254.5, 0.25)).toBe(10.5);
 });
+
+it.each([
+	{ x: 0, y: 0, east: NaN, south: NaN, height: 10 },
+	{ x: 0, y: 0.5, east: NaN, south: 14, height: 12 },
+	{ x: 0.5, y: 0, east: 14, south: NaN, height: 12 },
+])("skips missing pixels with zero weight at ($x, $y)", ({ x, y, east, south, height }) => {
+	const tile = new Float32Array(DEM_TILE_SIZE ** 2).fill(NaN);
+	tile[0] = 10;
+	tile[1] = east;
+	tile[DEM_TILE_SIZE] = south;
+	const sample = demSampler(new Map([["0/0", tile]]), 0);
+	expect(sample(x, y)).toBe(height);
+});

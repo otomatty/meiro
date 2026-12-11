@@ -299,7 +299,9 @@ export function readGround(bytes: Uint8Array, { width, height }: GridSpec): Grou
 	const blocked = new Uint8Array(count);
 	for (let index = 0; index < count; index++) {
 		const offset = index * strideBytes;
-		heights[index] = view.getFloat32(offset, true);
+		const elevation = view.getFloat32(offset, true);
+		if (!Number.isFinite(elevation)) throw new Error("Invalid ground height");
+		heights[index] = elevation;
 		kinds[index] = view.getUint8(offset + kind.offset);
 		blocked[index] = view.getUint8(offset + collision.offset);
 	}

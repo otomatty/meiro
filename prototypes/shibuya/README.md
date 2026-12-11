@@ -112,6 +112,6 @@ TOKYO_CACHE_DIR=/path/to/tokyo-cache bun run tokyo:build --public
 
 ## 出典
 
-国土交通省 Project PLATEAU「3D 都市モデル（東京都渋谷区）2025 年度」の建築物モデル（LOD2）と道路モデル・都市設備モデル（LOD3）を加工して使用しています。[PLATEAU の案内と利用条件](https://www.mlit.go.jp/plateau/start-guide/) · [元データの詳細](public/chunk-public/ATTRIBUTION.md)
+国土交通省 Project PLATEAU「3D 都市モデル（東京都渋谷区）2025 年度」の建築物モデル（LOD2）、道路モデル・都市設備モデル（LOD3）、橋梁モデル（LOD2）を加工して使用しています。[PLATEAU の案内と利用条件](https://www.mlit.go.jp/plateau/start-guide/) · [元データの詳細](public/chunk-public/ATTRIBUTION.md)
 
 標高は国土地理院の標高タイル（DEM5A）を加工して使用しています。[国土地理院の標高タイル](https://maps.gsi.go.jp/development/ichiran.html)

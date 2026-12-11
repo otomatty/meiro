@@ -87,8 +87,11 @@ async function readTexture(
 	bin: Uint8Array,
 	materialId: unknown,
 ): Promise<Texture | null> {
+	if (materialId === undefined) return null;
 	const material = object(array(json["materials"])[index(materialId)]);
-	const baseColor = object(material["pbrMetallicRoughness"])["baseColorTexture"];
+	const pbr = material["pbrMetallicRoughness"];
+	if (pbr === undefined) return null;
+	const baseColor = object(pbr)["baseColorTexture"];
 	if (baseColor === undefined) return null;
 	const texture = object(array(json["textures"])[index(object(baseColor)["index"])]);
 	const webp = object(object(texture["extensions"])["EXT_texture_webp"]);
