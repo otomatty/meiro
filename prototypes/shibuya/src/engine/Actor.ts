@@ -19,7 +19,7 @@ export class Actor {
 	private readonly texture: Texture;
 	private readonly mesh: Mesh;
 	private walkTime = 0;
-	private idleTime = Math.random() * 10;
+	private idleTime = 0;
 
 	/**
 	 * `fidgets`: the rows of the sheet are poses of someone standing about, not steps of a walk,

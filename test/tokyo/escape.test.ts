@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vite-plus/test";
 import world from "../../prototypes/shibuya/public/chunk-public/world.json";
 import groundUrl from "../../prototypes/shibuya/public/chunk-public/ground.bin?url&inline";
+import { CONTENT } from "../../prototypes/shibuya/src/escape/content.ts";
 import { gridIndex } from "../../prototypes/shibuya/src/shared/grid.ts";
 import { readGround, readWorld } from "../../prototypes/shibuya/src/shared/chunkFormat.ts";
 import {
@@ -42,6 +43,29 @@ function testGrid(width = 36, height = 10, metersPerUnit = 1): WalkGrid {
 
 const neverWatched = () => false;
 const hiddenAtFarEdge = (point: { x: number; z: number }) => point.x < 35;
+
+describe("Shibuya escape text", () => {
+	it("shows the collected keys and loop count", () => {
+		expect(CONTENT.keyStatus(new Set([1, 3]))).toBe("鍵 ● ○ ●");
+		expect(CONTENT.loopCount(2)).toBe("ループ 2 回");
+	});
+
+	it("shows the Space prompt only when there is a target", () => {
+		expect(CONTENT.inspectPrompt(CONTENT.targets.note)).toBe("Space · メモ");
+		expect(CONTENT.inspectPrompt("")).toBe("");
+	});
+
+	it("shows whole minutes and seconds in the escape result", () => {
+		expect(CONTENT.result(125, 1)).toBe("実時間 2 分 5 秒　ループ 1 回");
+		expect(CONTENT.result(125.9, 1)).toBe("実時間 2 分 5 秒　ループ 1 回");
+	});
+
+	it("preserves the reading labels and the stopped clock face", () => {
+		expect(CONTENT.readingLabel).toBe("調べた内容");
+		expect(CONTENT.diagramLabel).toBe("一番北から星形に、1 → 3 → 5 → 2 → 4");
+		expect(CONTENT.stoppedClock).toBe("0:00");
+	});
+});
 
 describe("Shibuya escape run", () => {
 	it("takes 30 real minutes to reach dawn and resets the clock and partial marks while keeping keys", () => {

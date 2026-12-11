@@ -65,11 +65,11 @@ export function createEscapeUi(fear: Fear, start: (selected: Fear) => void) {
 
 	const reading = child(root, "section");
 	reading.className = "escape-reading";
-	reading.setAttribute("aria-label", "調べた内容");
+	reading.setAttribute("aria-label", CONTENT.readingLabel);
 	reading.hidden = true;
 	const words = child(reading, "p");
 	const drawing = child(reading, "canvas");
-	drawing.setAttribute("aria-label", "一番北から星形に、1 → 3 → 5 → 2 → 4");
+	drawing.setAttribute("aria-label", CONTENT.diagramLabel);
 	drawOrder(drawing);
 	const close = child(reading, "button", CONTENT.close);
 	close.addEventListener("click", () => {
@@ -138,14 +138,14 @@ export function createEscapeUi(fear: Fear, start: (selected: Fear) => void) {
 			title.hidden = run.phase !== "title";
 			hud.hidden = run.phase === "title" || run.phase === "escaped";
 			clock.textContent = timeLabel(run.minutes);
-			keys.textContent = `鍵 ${([1, 2, 3] as const).map((key) => (run.keys.has(key) ? "●" : "○")).join(" ")}`;
-			loops.textContent = `ループ ${run.loops} 回`;
-			prompt.textContent = target ? `Space · ${target}` : "";
+			keys.textContent = CONTENT.keyStatus(run.keys);
+			loops.textContent = CONTENT.loopCount(run.loops);
+			prompt.textContent = CONTENT.inspectPrompt(target);
 			prompt.hidden = !target || reading.hidden === false || run.phase !== "play";
 			notice.hidden = run.seconds >= noticeUntil || run.phase !== "play";
 			fade.style.opacity = String(run.fade);
 			if (run.phase === "escaped" && end.hidden === true) {
-				result.textContent = `実時間 ${Math.floor(run.seconds / 60)} 分 ${Math.floor(run.seconds % 60)} 秒　ループ ${run.loops} 回`;
+				result.textContent = CONTENT.result(run.seconds, run.loops);
 				end.hidden = false;
 			}
 			const { dataset } = document.body;

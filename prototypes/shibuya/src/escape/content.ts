@@ -1,3 +1,7 @@
+import type { Key } from "../shared/escape/rules.ts";
+
+const KEYS: readonly Key[] = [1, 2, 3];
+
 export const CONTENT = {
 	title: "夜明けまでの区画",
 	fear: "怖さ",
@@ -22,6 +26,14 @@ export const CONTENT = {
 	escaped: "脱出した",
 	close: "閉じる · Space / Esc",
 	controls: "Space で調べる　M で消音",
+	readingLabel: "調べた内容",
+	diagramLabel: "一番北から星形に、1 → 3 → 5 → 2 → 4",
+	stoppedClock: "0:00",
+	keyStatus: (keys: ReadonlySet<Key>) => `鍵 ${KEYS.map((key) => (keys.has(key) ? "●" : "○")).join(" ")}`,
+	loopCount: (loops: number) => `ループ ${loops} 回`,
+	inspectPrompt: (target: string) => (target ? `Space · ${target}` : ""),
+	result: (seconds: number, loops: number) =>
+		`実時間 ${Math.floor(seconds / 60)} 分 ${Math.floor(seconds % 60)} 秒　ループ ${loops} 回`,
 	targets: {
 		board: "掲示板",
 		clock: "止まった時計",

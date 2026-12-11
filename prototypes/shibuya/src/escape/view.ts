@@ -23,6 +23,7 @@ import type { Point } from "../shared/orbit.ts";
 import { groundHeight, type WalkGrid } from "../shared/walk.ts";
 import { shadowEnd, type EscapePlaces } from "../shared/escape/places.ts";
 import { KEY_DISTANCE, KEY_PITCH, KEY_YAW, SAFETY_RADIUS, visibleDistance } from "../shared/escape/rules.ts";
+import { CONTENT } from "./content.ts";
 
 type City = NonNullable<Awaited<ReturnType<typeof loadScene>>>;
 const NIGHT = "#10192b";
@@ -181,7 +182,7 @@ function sign(group: Group, kind: "board" | "clock" | "note") {
 	if (kind === "clock") {
 		context.font = "bold 24px monospace";
 		context.textAlign = "center";
-		context.fillText("0:00", 32, 29);
+		context.fillText(CONTENT.stoppedClock, 32, 29);
 	} else {
 		for (let row = 0; row < 3; row++) context.fillRect(12, 11 + row * 8, 40 - row * 6, 2);
 	}
