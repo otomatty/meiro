@@ -66,7 +66,9 @@ export function createInput(
 		(event) => {
 			event.preventDefault();
 			const pageHeight = canvas.clientHeight || window.innerHeight;
-			state.distance = zoomDistance(state.distance, wheelPixels(event.deltaY, event.deltaMode, pageHeight));
+			// Read deltaMode before deltaY: Gecko converts line deltas to pixels once deltaY is read first.
+			const { deltaMode } = event;
+			state.distance = zoomDistance(state.distance, wheelPixels(event.deltaY, deltaMode, pageHeight));
 		},
 		{ passive: false },
 	);
