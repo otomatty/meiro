@@ -33,6 +33,7 @@ import {
 	MAX_CHUNK_LOADS,
 	type StreamingView,
 } from "./shared/chunkStreaming.ts";
+import { createChunkLoader } from "./shared/chunkLoader.ts";
 import { readDeck } from "./shared/deck.ts";
 import type { Point } from "./shared/orbit.ts";
 import type { Quality } from "./shared/quality.ts";
@@ -313,16 +314,14 @@ export async function loadScene(directory: ChunkDirectory) {
 	scene.fog = fog;
 	const hero = new Actor(knight);
 	const chunks = new Map<string, Awaited<ReturnType<typeof loadChunk>>>();
-	const pending = new Map<string, Promise<void>>();
-	const failed = new Set<string>();
 	const worldChunks = world.chunks;
 	let desired: ReturnType<typeof chunkSelection> = { load: [], unload: new Set() };
 	let low = false;
-
-	async function startChunk(location: ChunkLocation): Promise<void> {
-		const { id, dir } = location;
-		try {
-			const chunk = await loadChunk(`${directory}${dir}/`, location, walkMap, body, () => low);
+	const loader = createChunkLoader({
+		maxConcurrent: MAX_CHUNK_LOADS,
+		isLoaded: (id) => chunks.has(id),
+		load: (location) => loadChunk(`${directory}${location.dir}/`, location, walkMap, body, () => low),
+		onLoad: ({ id }, chunk) => {
 			if (desired.unload.has(id)) {
 				chunk.dispose();
 				return;
@@ -330,28 +329,23 @@ export async function loadScene(directory: ChunkDirectory) {
 			chunk.setLow(low);
 			scene.add(chunk.ground, chunk.buildings);
 			chunks.set(id, chunk);
-		} catch (error) {
-			failed.add(id);
-			console.warn(`区画 ${id} を読み込めませんでした`, error);
-		} finally {
-			pending.delete(id);
-			pumpChunks();
-		}
+		},
+		schedule: (callback, ms) => {
+			setTimeout(callback, ms);
+		},
+		onError: (id, error, willRetry) => {
+			console.warn(`区画 ${id} を読み込めませんでした${willRetry ? "。あとで読み直します" : ""}`, error);
+		},
+	});
+
+	/** Wait for the wanted chunks, including retries, then return the IDs that could not be read. */
+	function waitForChunks(): Promise<string[]> {
+		return loader.settled();
 	}
 
-	function pumpChunks(): void {
-		for (const location of desired.load) {
-			if (pending.size >= MAX_CHUNK_LOADS) break;
-			const { id } = location;
-			if (chunks.has(id) || pending.has(id) || failed.has(id)) continue;
-			pending.set(id, startChunk(location));
-		}
-	}
-
-	async function waitForChunks(): Promise<void> {
-		if (pending.size === 0) return;
-		await Promise.all(pending.values());
-		return waitForChunks();
+	/** Wait for the fetches in flight only. Failed chunks keep retrying in the background. */
+	function waitForFirstLoads(): Promise<void> {
+		return loader.idle();
 	}
 
 	function setChunkQuality(quality: Quality): void {
@@ -384,7 +378,7 @@ export async function loadScene(directory: ChunkDirectory) {
 			chunks.delete(id);
 		}
 		setChunkQuality(quality);
-		pumpChunks();
+		loader.setWanted(desired.load);
 	}
 	const updateOcclusion = (...args: Parameters<ReturnType<typeof buildingOcclusion>["update"]>) => {
 		for (const chunk of chunks.values()) chunk.updateOcclusion(...args);
@@ -436,5 +430,6 @@ export async function loadScene(directory: ChunkDirectory) {
 		},
 		totalChunks: worldChunks.length,
 		waitForChunks,
+		waitForFirstLoads,
 	};
 }

@@ -2,7 +2,14 @@
 import { describe, expect, it } from "vite-plus/test";
 import world from "../../prototypes/shibuya/public/chunk-public/world.json";
 import groundUrl from "../../prototypes/shibuya/public/chunk-public/ground.bin?url&inline";
-import { BENCH_SECONDS, benchPose, benchStats } from "../../prototypes/shibuya/src/shared/bench.ts";
+import {
+	BENCH_SECONDS,
+	benchFailureMessage,
+	benchPose,
+	benchProgress,
+	benchStartFailure,
+	benchStats,
+} from "../../prototypes/shibuya/src/shared/bench.ts";
 import { readGround, readWorld } from "../../prototypes/shibuya/src/shared/chunkFormat.ts";
 import { canStand, nearestWalkable, PLAYER_RADIUS, type WalkGrid } from "../../prototypes/shibuya/src/shared/walk.ts";
 
@@ -51,5 +58,22 @@ describe("Shibuya benchmark", () => {
 		expect(stats.averageFps).toBeCloseTo(200_000 / 2130);
 		expect(stats.onePercentLowFps).toBeCloseTo(1000 / 75);
 		expect(stats.worstFrameMs).toBe(100);
+	});
+
+	it("refuses to start when a route chunk could not be read and asks for a rerun", () => {
+		expect(benchStartFailure([])).toBeUndefined();
+		const failure = benchStartFailure(["c2_1"]);
+		expect(failure).toEqual({ kind: "missing-chunks", chunks: ["c2_1"] });
+		const message = benchFailureMessage(failure ?? { kind: "hidden" });
+		expect(message).toContain("c2_1");
+		expect(message).toContain("測り直して");
+	});
+
+	it("drops the run when the tab was hidden, even if the time is up", () => {
+		expect(benchProgress(5, false)).toBe("running");
+		expect(benchProgress(BENCH_SECONDS, false)).toBe("finished");
+		expect(benchProgress(5, true)).toBe("interrupted");
+		expect(benchProgress(35, true)).toBe("interrupted");
+		expect(benchFailureMessage({ kind: "hidden" })).toContain("測り直して");
 	});
 });
