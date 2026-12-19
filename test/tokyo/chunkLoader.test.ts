@@ -119,4 +119,45 @@ describe("chunk loader", () => {
 		await advance(60_000);
 		expect(missing).toEqual(["c2_1"]);
 	});
+
+	it("finishes the first loads without waiting for scheduled retries", async () => {
+		const { loader, attempts, advance } = harness({ c1_1: 1 });
+		loader.setWanted([location("c1_1")]);
+		let idle = false;
+		void loader.idle().then(() => {
+			idle = true;
+			return idle;
+		});
+		await advance(0);
+		expect(idle).toBe(true);
+		expect(attempts.get("c1_1")).toBe(1);
+	});
+
+	it("starts at most the allowed number of loads and starts the next when one finishes", async () => {
+		const started: string[] = [];
+		const finish = new Map<string, () => void>();
+		const loaded = new Set<string>();
+		const loader = createChunkLoader<string>({
+			maxConcurrent: 2,
+			isLoaded: (id) => loaded.has(id),
+			load: ({ id }) => {
+				started.push(id);
+				return new Promise<string>((resolve) => {
+					finish.set(id, () => {
+						resolve(id);
+					});
+				});
+			},
+			onLoad: ({ id }) => {
+				loaded.add(id);
+			},
+			schedule: () => {},
+		});
+		loader.setWanted([location("c1_1"), location("c2_1"), location("c1_2")]);
+		await flush();
+		expect(started).toEqual(["c1_1", "c2_1"]);
+		finish.get("c1_1")?.();
+		await flush();
+		expect(started).toEqual(["c1_1", "c2_1", "c1_2"]);
+	});
 });

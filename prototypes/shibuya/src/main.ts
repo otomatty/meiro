@@ -84,12 +84,16 @@ async function start(canvas: HTMLCanvasElement, hud: HTMLElement, status: HTMLEl
 	});
 	const fogDistance = () => (escape ? state.distance + escape.sight : state.distance * FOG_FAR_FACTOR);
 	loaded.updateChunks(player, activeQuality, state.distance, fogDistance(), view(), bench ? BENCH_ROUTE : undefined);
-	const missingChunks = await loaded.waitForChunks();
-	// Normal play continues with the chunks it has; the benchmark needs the whole route.
-	const startFailure = bench ? benchStartFailure(missingChunks) : undefined;
-	if (startFailure) {
-		showBenchFailure(status, startFailure);
-		return;
+	if (bench) {
+		// The benchmark needs the whole route, so wait for retries to finish before timing.
+		const startFailure = benchStartFailure(await loaded.waitForChunks());
+		if (startFailure) {
+			showBenchFailure(status, startFailure);
+			return;
+		}
+	} else {
+		// Normal play starts with the chunks it has while failed chunks retry in the background.
+		await loaded.waitForFirstLoads();
 	}
 	let fastMs = 0;
 	const recentFrames: number[] = [];

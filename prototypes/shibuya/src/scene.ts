@@ -338,9 +338,14 @@ export async function loadScene(directory: ChunkDirectory) {
 		},
 	});
 
-	/** Wait for the wanted chunks, then return the IDs that could not be read. */
+	/** Wait for the wanted chunks, including retries, then return the IDs that could not be read. */
 	function waitForChunks(): Promise<string[]> {
 		return loader.settled();
+	}
+
+	/** Wait for the fetches in flight only. Failed chunks keep retrying in the background. */
+	function waitForFirstLoads(): Promise<void> {
+		return loader.idle();
 	}
 
 	function setChunkQuality(quality: Quality): void {
@@ -425,5 +430,6 @@ export async function loadScene(directory: ChunkDirectory) {
 		},
 		totalChunks: worldChunks.length,
 		waitForChunks,
+		waitForFirstLoads,
 	};
 }

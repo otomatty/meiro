@@ -81,11 +81,21 @@ export function createChunkLoader<T>(options: ChunkLoaderOptions<T>) {
 		return settled();
 	}
 
+	/** Resolves once no fetch is in flight, without waiting for scheduled retries. */
+	async function idle(): Promise<void> {
+		if (pending.size === 0) return;
+		await new Promise<void>((resolve) => {
+			waiters.push(resolve);
+		});
+		return idle();
+	}
+
 	return {
 		setWanted(next: readonly ChunkLocation[]): void {
 			wanted = next;
 			pump();
 		},
 		settled,
+		idle,
 	};
 }
