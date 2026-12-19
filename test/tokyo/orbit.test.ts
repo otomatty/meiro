@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vite-plus/test";
-import { approachYaw, facingColumn, movement, turnTarget } from "../../prototypes/shibuya/src/shared/orbit.ts";
+import {
+	approachYaw,
+	facingColumn,
+	movement,
+	turnTarget,
+	WHEEL_DELTA,
+	wheelPixels,
+	zoomDistance,
+} from "../../prototypes/shibuya/src/shared/orbit.ts";
 
 describe("Shibuya camera orbit", () => {
 	it("steps the target 45 degrees in either direction across the seam", () => {
@@ -38,5 +46,24 @@ describe("Shibuya camera orbit", () => {
 			"up",
 			"right",
 		]);
+	});
+});
+
+describe("wheel zoom", () => {
+	const PAGE_HEIGHT = 720;
+
+	it("turns one page of wheel movement into one screen of pixels", () => {
+		const byPage = zoomDistance(26, wheelPixels(1, WHEEL_DELTA.page, PAGE_HEIGHT));
+		const byPixels = zoomDistance(26, wheelPixels(PAGE_HEIGHT, WHEEL_DELTA.pixel, PAGE_HEIGHT));
+		expect(byPage).toBeCloseTo(byPixels);
+		expect(byPage - 26).toBeGreaterThan(1);
+	});
+
+	it("keeps pixel and line deltas as they were", () => {
+		expect(wheelPixels(100, WHEEL_DELTA.pixel, PAGE_HEIGHT)).toBe(100);
+		expect(wheelPixels(3, WHEEL_DELTA.line, PAGE_HEIGHT)).toBe(48);
+		expect(zoomDistance(26, 100)).toBeCloseTo(26 * Math.exp(0.1));
+		expect(zoomDistance(26, 100_000)).toBe(60);
+		expect(zoomDistance(26, -100_000)).toBe(8);
 	});
 });

@@ -38,3 +38,24 @@ export function facingColumn(heading: number, yaw: number): Facing {
 	if (Math.abs(direction) >= 3 * diagonal) return "up";
 	return direction > 0 ? "right" : "left";
 }
+
+/** Values of WheelEvent.deltaMode, kept here so the conversion does not depend on the DOM. */
+export const WHEEL_DELTA = { pixel: 0, line: 1, page: 2 } as const;
+const LINE_PIXELS = 16;
+const MIN_DISTANCE = 8;
+const MAX_DISTANCE = 60;
+
+export function clampDistance(distance: number): number {
+	return Math.max(MIN_DISTANCE, Math.min(MAX_DISTANCE, distance));
+}
+
+/** Convert a wheel delta to pixels. A page is the height of the view in CSS pixels. */
+export function wheelPixels(delta: number, deltaMode: number, pageHeight: number): number {
+	if (deltaMode === WHEEL_DELTA.line) return delta * LINE_PIXELS;
+	if (deltaMode === WHEEL_DELTA.page) return delta * pageHeight;
+	return delta;
+}
+
+export function zoomDistance(distance: number, pixels: number): number {
+	return clampDistance(distance * Math.exp(pixels * 0.001));
+}

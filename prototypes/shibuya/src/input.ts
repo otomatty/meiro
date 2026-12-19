@@ -1,4 +1,4 @@
-import { turnTarget } from "./shared/orbit.ts";
+import { clampDistance, turnTarget, wheelPixels, zoomDistance } from "./shared/orbit.ts";
 import type { QualityMode } from "./shared/quality.ts";
 
 const MOVE_KEYS = new Set(["KeyW", "KeyS", "KeyA", "KeyD", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"]);
@@ -10,10 +10,6 @@ function axis(positive: boolean, negative: boolean): number {
 
 function clampPitch(pitch: number): number {
 	return Math.max(15 * RAD, Math.min(60 * RAD, pitch));
-}
-
-function clampDistance(distance: number): number {
-	return Math.max(8, Math.min(60, distance));
 }
 
 export function createInput(
@@ -69,8 +65,8 @@ export function createInput(
 		"wheel",
 		(event) => {
 			event.preventDefault();
-			const units = event.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 : 1;
-			state.distance = clampDistance(state.distance * Math.exp(event.deltaY * units * 0.001));
+			const pageHeight = canvas.clientHeight || window.innerHeight;
+			state.distance = zoomDistance(state.distance, wheelPixels(event.deltaY, event.deltaMode, pageHeight));
 		},
 		{ passive: false },
 	);
