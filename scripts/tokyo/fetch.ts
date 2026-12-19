@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import {
 	DEM_TILE_SIZE,
@@ -8,6 +8,7 @@ import {
 	demTileKey,
 	parseDemTile,
 } from "../../prototypes/shibuya/src/shared/dem.ts";
+import { cachedDownload, type CacheStore } from "../../prototypes/shibuya/src/shared/downloadCache.ts";
 import { enuFrame } from "../../prototypes/shibuya/src/shared/geo.ts";
 import type { GridSpec } from "../../prototypes/shibuya/src/shared/grid.ts";
 
@@ -52,19 +53,53 @@ function cached(dataset: keyof typeof DATASETS, path: string): Promise<Uint8Arra
 	return cachedFile(join(dataset, path), new URL(path, DATASETS[dataset]));
 }
 
-async function cachedFile(path: string, url: URL): Promise<Uint8Array> {
-	const filename = join(TOKYO_CACHE_DIR, path);
-	try {
-		return await readFile(filename);
-	} catch (error) {
-		if (!(error instanceof Error && "code" in error && error.code === "ENOENT")) throw error;
-	}
+function fileStore(filename: string): CacheStore {
+	return {
+		async read() {
+			try {
+				return await readFile(filename);
+			} catch (error) {
+				if (error instanceof Error && "code" in error && error.code === "ENOENT") return null;
+				throw error;
+			}
+		},
+		async write(bytes) {
+			// Write beside the target and rename, so an interrupted write never leaves a partial file under the real name.
+			const temporary = `${filename}.${process.pid}.${Date.now()}.tmp`;
+			await mkdir(dirname(filename), { recursive: true });
+			try {
+				await writeFile(temporary, bytes);
+				await rename(temporary, filename);
+			} catch (error) {
+				await rm(temporary, { force: true });
+				throw error;
+			}
+		},
+		async remove() {
+			await rm(filename, { force: true });
+		},
+	};
+}
+
+async function download(url: URL): Promise<Uint8Array> {
 	const response = await fetch(url);
 	if (!response.ok) throw new Error(`Could not download ${url.href}: ${response.status}`);
-	const bytes = new Uint8Array(await response.arrayBuffer());
-	await mkdir(dirname(filename), { recursive: true });
-	await writeFile(filename, bytes);
-	return bytes;
+	return new Uint8Array(await response.arrayBuffer());
+}
+
+/** Read a cached download. When `parse` is given, only bytes it accepts are kept in the cache. */
+function cachedFile(path: string, url: URL): Promise<Uint8Array>;
+function cachedFile<T>(path: string, url: URL, parse: (bytes: Uint8Array) => T): Promise<T>;
+function cachedFile(path: string, url: URL, parse = (bytes: Uint8Array): unknown => bytes): Promise<unknown> {
+	const filename = join(TOKYO_CACHE_DIR, path);
+	return cachedDownload(
+		fileStore(filename),
+		() => download(url),
+		parse,
+		(error) => {
+			console.warn(`Discarding unreadable cache ${filename} and downloading it again`, error);
+		},
+	);
 }
 
 function chunkRegion() {
@@ -115,6 +150,10 @@ export async function* bridgeTiles() {
 	}
 }
 
+function parseDemBytes(bytes: Uint8Array): Float32Array {
+	return parseDemTile(new TextDecoder().decode(bytes));
+}
+
 export async function loadDem(grid: GridSpec): Promise<Float32Array> {
 	const { geodetic } = enuFrame(CENTER);
 	const pixel = (east: number, north: number) => {
@@ -134,7 +173,7 @@ export async function loadDem(grid: GridSpec): Promise<Float32Array> {
 			const key = demTileKey(x, y);
 			const path = `dem5a/${DEM_ZOOM}/${key}.txt`;
 			const url = new URL(path, "https://cyberjapandata.gsi.go.jp/xyz/");
-			loads.push(cachedFile(path, url).then((bytes) => [key, parseDemTile(new TextDecoder().decode(bytes))]));
+			loads.push(cachedFile(path, url, parseDemBytes).then((heights) => [key, heights]));
 		}
 	}
 	const demTiles = new Map(await Promise.all(loads));
