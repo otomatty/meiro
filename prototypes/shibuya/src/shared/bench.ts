@@ -51,3 +51,23 @@ export function benchStats(frameMs: readonly number[]) {
 		worstFrameMs: worstFirst[0] ?? 0,
 	};
 }
+
+export type BenchFailure = { kind: "missing-chunks"; chunks: readonly string[] } | { kind: "hidden" };
+
+/** The benchmark only starts when every chunk on its route was read. */
+export function benchStartFailure(missingChunks: readonly string[]): BenchFailure | undefined {
+	return missingChunks.length > 0 ? { kind: "missing-chunks", chunks: [...missingChunks] } : undefined;
+}
+
+/** A hidden tab stops rendering, so a run that was hidden at any point cannot give a result. */
+export function benchProgress(seconds: number, hidden: boolean): "running" | "finished" | "interrupted" {
+	if (hidden) return "interrupted";
+	return seconds >= BENCH_SECONDS ? "finished" : "running";
+}
+
+export function benchFailureMessage(failure: BenchFailure): string {
+	const rerun = "ページを再読み込みして測り直してください。";
+	if (failure.kind === "hidden")
+		return `計測中にタブが隠れたため、結果を出しませんでした。タブを表示したまま、${rerun}`;
+	return `区画 ${failure.chunks.join("、")} を読み込めなかったため、計測を始めませんでした。通信を確かめてから、${rerun}`;
+}

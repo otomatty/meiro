@@ -1,5 +1,5 @@
 import type { WebGLRenderer } from "three";
-import { benchStats } from "./shared/bench.ts";
+import { benchFailureMessage, benchStats, type BenchFailure } from "./shared/bench.ts";
 import type { LayerPoint } from "./shared/deck.ts";
 
 export function createHud(element: HTMLElement, dataLabel: string) {
@@ -98,4 +98,11 @@ export function showBenchResult(
 		void copyResult();
 	});
 	panel.hidden = false;
+}
+
+/** Show why the benchmark gave no result, with how to measure again. */
+export function showBenchFailure(status: HTMLElement, failure: BenchFailure) {
+	document.body.dataset["benchError"] = failure.kind;
+	status.textContent = benchFailureMessage(failure);
+	status.hidden = false;
 }

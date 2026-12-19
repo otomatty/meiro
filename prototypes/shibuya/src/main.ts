@@ -2,10 +2,10 @@ import { VignetteEffect } from "postprocessing";
 import { PerspectiveCamera, Vector3, WebGLRenderer } from "three";
 import { createPostProcessing, type PostProcessing } from "./engine/post.ts";
 import { createEscapeGame } from "./escape/game.ts";
-import { createHud, showBenchResult } from "./hud.ts";
+import { createHud, showBenchFailure, showBenchResult } from "./hud.ts";
 import { createInput } from "./input.ts";
 import { loadScene } from "./scene.ts";
-import { BENCH_ROUTE, BENCH_SECONDS, benchPose } from "./shared/bench.ts";
+import { BENCH_ROUTE, BENCH_SECONDS, benchPose, benchProgress, benchStartFailure } from "./shared/bench.ts";
 import { CAMERA_FOV, DEFAULT_DISTANCE, FOG_FAR_FACTOR, streamingRange } from "./shared/chunkStreaming.ts";
 import { readDataSource } from "./shared/dataSource.ts";
 import { approachYaw, facingColumn, movement } from "./shared/orbit.ts";
@@ -84,7 +84,13 @@ async function start(canvas: HTMLCanvasElement, hud: HTMLElement, status: HTMLEl
 	});
 	const fogDistance = () => (escape ? state.distance + escape.sight : state.distance * FOG_FAR_FACTOR);
 	loaded.updateChunks(player, activeQuality, state.distance, fogDistance(), view(), bench ? BENCH_ROUTE : undefined);
-	await loaded.waitForChunks();
+	const missingChunks = await loaded.waitForChunks();
+	// Normal play continues with the chunks it has; the benchmark needs the whole route.
+	const startFailure = bench ? benchStartFailure(missingChunks) : undefined;
+	if (startFailure) {
+		showBenchFailure(status, startFailure);
+		return;
+	}
 	let fastMs = 0;
 	const recentFrames: number[] = [];
 	const benchFrames: number[] = [];
@@ -93,6 +99,7 @@ async function start(canvas: HTMLCanvasElement, hud: HTMLElement, status: HTMLEl
 	let height = 0;
 	let previous: number | undefined;
 	let started: number | undefined;
+	let benchHidden = false;
 
 	const frame = (now: number) => {
 		const firstFrame = previous === undefined;
@@ -221,14 +228,26 @@ async function start(canvas: HTMLCanvasElement, hud: HTMLElement, status: HTMLEl
 		}
 		if (bench) {
 			benchConfigurations.add(`${label} · ${width} × ${height}`);
-			if (benchTime >= BENCH_SECONDS) {
+			const progress = benchProgress(benchTime, benchHidden);
+			if (progress === "interrupted") {
+				hud.hidden = true;
+				showBenchFailure(status, { kind: "hidden" });
+				return;
+			}
+			if (progress === "finished") {
 				showBenchResult(renderer, label, benchFrames, benchConfigurations);
 				return;
 			}
 		}
 		requestAnimationFrame(frame);
 	};
-	if (bench) document.body.dataset["benchmark"] = "1";
+	if (bench) {
+		document.body.dataset["benchmark"] = "1";
+		// Hidden tabs stop rendering, so one frame would cover the hidden time and skip most of the route.
+		document.addEventListener("visibilitychange", () => {
+			if (document.hidden && started !== undefined) benchHidden = true;
+		});
+	}
 	requestAnimationFrame(frame);
 }
 
